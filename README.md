@@ -52,14 +52,14 @@ The report and notes were written for the project's owner, so "you" and "your br
 
 ## Run it
 
-The saved features are attached to this repo's [release](https://github.com/brandontautuan/ds004752-memory-load-decoding/releases/tag/v1.0), so you don't need the recordings.
+The saved features are attached to this repo's [release](https://github.com/brandontautuan/memory-load-decoding/releases/tag/v1.0), so you don't need the recordings.
 
 ```bash
-git clone https://github.com/brandontautuan/ds004752-memory-load-decoding.git
-cd ds004752-memory-load-decoding
+git clone https://github.com/brandontautuan/memory-load-decoding.git
+cd memory-load-decoding
 
 # saved features (about 575 MB); this creates cache/
-curl -LO https://github.com/brandontautuan/ds004752-memory-load-decoding/releases/download/v1.0/cache.zip
+curl -LO https://github.com/brandontautuan/memory-load-decoding/releases/download/v1.0/cache.zip
 unzip cache.zip
 
 # Python 3.12 environment, kept outside this folder
