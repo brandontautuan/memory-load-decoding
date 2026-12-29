@@ -79,3 +79,7 @@ To rebuild the features from the raw recordings instead, download ds004752 from 
 The recordings are on OpenNeuro as [ds004752, version 1.0.1](https://doi.org/10.18112/openneuro.ds004752.v1.0.1), released under CC0. The dataset's text files here and the saved features come from it. If you use them, please cite the authors' paper:
 
 > Dimakopoulos V, Mégevand P, Stieglitz LH, Imbach L, Sarnthein J (2022). Information flows from hippocampus to auditory cortex during replay of verbal working memory items. *eLife* 11:e78677. https://doi.org/10.7554/eLife.78677
+
+## License
+
+The code and write-up are under the [MIT license](LICENSE). The dataset's own files stay CC0, as its authors released them.
