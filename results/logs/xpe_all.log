@@ -1,0 +1,201 @@
+[19:56:23] root <dataset folder>; subjects ['01', '02', '03', '04', '05', '06', '07', '08', '09', '10', '11', '12', '13', '14', '15']; mode=xpe; timing gate=relaxed
+[19:56:23] python 3.12.12, mne 1.13.2, scikit-learn 1.10.0, numpy 2.5.5, scipy 1.18.1, pandas 3.1.2, joblib 1.6.0, matplotlib 3.11.2
+[19:56:23] Without post-error trials sub-01: 155 of 163 trials (removed 8); class counts {'4': 53, '6': 47, '8': 55}; outer CV LOSO, main folds held fixed (train/test): [(117, 38), (113, 42), (119, 36), (116, 39)]
+[19:56:24]   scalp    : balanced acc 0.496 (main 0.528), C per fold [1.0, 0.01, 1.0, 0.01]
+[19:56:24]   seeg     : balanced acc 0.454 (main 0.474), C per fold [0.01, 1.0, 1.0, 0.01]
+[19:56:24]   combined : balanced acc 0.494 (main 0.539), C per fold [0.1, 1.0, 0.01, 0.01]
+[19:56:27]   seeg_matched (17 of 42 bipolar ch, 20 draws): mean 0.455 ± 0.034 (main 0.462)
+[19:56:37]     permutation scalp [within]: null mean 0.356 (SD 0.038), p = 0.0050  [10 s]
+[19:56:47]     permutation scalp [global]: null mean 0.335 (SD 0.045), p = 0.0050  [10 s]
+[19:56:59]     permutation seeg [within]: null mean 0.356 (SD 0.035), p = 0.0050  [12 s]
+[19:57:10]     permutation seeg [global]: null mean 0.324 (SD 0.046), p = 0.0050  [12 s]
+[19:57:24]     permutation combined [within]: null mean 0.356 (SD 0.037), p = 0.0050  [13 s]
+[19:57:37]     permutation combined [global]: null mean 0.328 (SD 0.045), p = 0.0050  [14 s]
+[19:57:37]   translated SEEG (Eval B): balanced acc 0.384 (main 0.395)
+[19:57:37]   red flags: none; timings (s): {"model1_main": 3.2, "permutations": 70.6, "model2": 0.0, "total": 73.8}
+[19:57:37] rerun without post-error trials sub-01 done in 74 s
+[19:57:37] Without post-error trials sub-02: 235 of 273 trials (removed 38); class counts {'4': 82, '6': 78, '8': 75}; outer CV LOSO, main folds held fixed (train/test): [(196, 39), (199, 36), (209, 26), (204, 31), (202, 33), (201, 34), (199, 36)]
+[19:57:38]   scalp    : balanced acc 0.453 (main 0.449), C per fold [0.001, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001]
+[19:57:40]   seeg     : balanced acc 0.405 (main 0.422), C per fold [0.1, 0.001, 0.01, 0.001, 0.01, 0.001, 0.01]
+[19:57:41]   combined : balanced acc 0.433 (main 0.463), C per fold [1.0, 0.001, 0.01, 10.0, 10.0, 0.001, 0.001]
+[19:57:45]   seeg_matched (6 of 56 bipolar ch, 20 draws): mean 0.379 ± 0.028 (main 0.392)
+[19:58:30]     permutation scalp [within]: null mean 0.329 (SD 0.037), p = 0.0050  [45 s]
+[19:59:24]     permutation scalp [global]: null mean 0.334 (SD 0.037), p = 0.0050  [54 s]
+[20:00:18]     permutation seeg [within]: null mean 0.339 (SD 0.035), p = 0.0398  [55 s]
+[20:01:13]     permutation seeg [global]: null mean 0.332 (SD 0.037), p = 0.0149  [54 s]
+[20:02:09]     permutation combined [within]: null mean 0.339 (SD 0.036), p = 0.0100  [57 s]
+[20:03:06]     permutation combined [global]: null mean 0.333 (SD 0.034), p = 0.0100  [56 s]
+[20:03:06]   translated SEEG (Eval B): balanced acc 0.414 (main 0.417)
+[20:03:06]   red flags: none; timings (s): {"model1_main": 7.5, "permutations": 320.8, "model2": 0.0, "total": 328.4}
+[20:03:06] rerun without post-error trials sub-02 done in 328 s
+[20:03:06] Without post-error trials sub-03: 115 of 124 trials (removed 9); class counts {'4': 34, '6': 43, '8': 38}; outer CV LOSO, main folds held fixed (train/test): [(79, 36), (80, 35), (71, 44)]
+[20:03:06]   scalp    : balanced acc 0.371 (main 0.355), C per fold [0.001, 10.0, 10.0]
+[20:03:06]   seeg     : balanced acc 0.381 (main 0.376), C per fold [1.0, 0.1, 1.0]
+[20:03:06]   combined : balanced acc 0.402 (main 0.381), C per fold [1.0, 0.1, 0.01]
+[20:03:06]   seeg_matched (6 of 35 bipolar ch, 20 draws): mean 0.390 ± 0.028 (main 0.369)
+[20:03:10]     permutation scalp [within]: null mean 0.348 (SD 0.046), p = 0.3184  [4 s]
+[20:03:14]     permutation scalp [global]: null mean 0.334 (SD 0.046), p = 0.2189  [4 s]
+[20:03:18]     permutation seeg [within]: null mean 0.335 (SD 0.050), p = 0.1741  [4 s]
+[20:03:23]     permutation seeg [global]: null mean 0.332 (SD 0.051), p = 0.1891  [4 s]
+[20:03:28]     permutation combined [within]: null mean 0.336 (SD 0.049), p = 0.1144  [5 s]
+[20:03:32]     permutation combined [global]: null mean 0.333 (SD 0.053), p = 0.1343  [5 s]
+[20:03:32]   translated SEEG (Eval B): balanced acc 0.343 (main 0.331)
+[20:03:32]   red flags: none; timings (s): {"model1_main": 0.8, "permutations": 25.9, "model2": 0.0, "total": 26.8}
+[20:03:32] rerun without post-error trials sub-03 done in 27 s
+[20:03:32] Without post-error trials sub-04: 84 of 89 trials (removed 5); class counts {'4': 31, '6': 29, '8': 24}; outer CV StratifiedKFold(5), main folds held fixed (train/test): [(67, 17), (66, 18), (67, 17), (68, 16), (68, 16)]
+[20:03:33]   scalp    : balanced acc 0.490 (main 0.513), C per fold [1.0, 1.0, 0.001, 1.0, 0.01]
+[20:03:33]   seeg     : balanced acc 0.585 (main 0.631), C per fold [0.001, 0.001, 1.0, 0.001, 0.01]
+[20:03:34]   combined : balanced acc 0.605 (main 0.583), C per fold [0.001, 0.01, 0.01, 0.01, 0.01]
+[20:03:35]   seeg_matched (17 of 56 bipolar ch, 20 draws): mean 0.539 ± 0.042 (main 0.551)
+[20:03:54]     permutation scalp [within]: null mean 0.323 (SD 0.057), p = 0.0050  [19 s]
+[20:04:13]     permutation scalp [global]: null mean 0.327 (SD 0.061), p = 0.0050  [18 s]
+[20:04:31]     permutation seeg [within]: null mean 0.329 (SD 0.065), p = 0.0050  [18 s]
+[20:04:50]     permutation seeg [global]: null mean 0.324 (SD 0.064), p = 0.0050  [18 s]
+[20:05:14]     permutation combined [within]: null mean 0.323 (SD 0.064), p = 0.0050  [24 s]
+[20:05:50]     permutation combined [global]: null mean 0.322 (SD 0.064), p = 0.0050  [37 s]
+[20:05:51]   translated SEEG (Eval B): balanced acc 0.351 (main 0.390)
+[20:05:51]   red flags: none; timings (s): {"model1_main": 3.2, "permutations": 135.0, "model2": 0.0, "total": 138.2}
+[20:05:51] rerun without post-error trials sub-04 done in 138 s
+[20:05:51] Without post-error trials sub-05: 110 of 121 trials (removed 11); class counts {'4': 41, '6': 40, '8': 29}; outer CV LOSO, main folds held fixed (train/test): [(72, 38), (78, 32), (70, 40)]
+[20:05:51]   scalp    : balanced acc 0.461 (main 0.458), C per fold [0.1, 0.01, 1.0]
+[20:05:51]   seeg     : balanced acc 0.509 (main 0.521), C per fold [0.01, 0.1, 0.01]
+[20:05:51]   combined : balanced acc 0.556 (main 0.548), C per fold [1.0, 0.01, 1.0]
+[20:22:53]   seeg_matched (18 of 28 bipolar ch, 20 draws): mean 0.489 ± 0.030 (main 0.484)
+[20:22:58]     permutation scalp [within]: null mean 0.328 (SD 0.048), p = 0.0050  [5 s]
+[20:23:34]     permutation scalp [global]: null mean 0.333 (SD 0.053), p = 0.0199  [36 s]
+[20:24:15]     permutation seeg [within]: null mean 0.332 (SD 0.052), p = 0.0050  [40 s]
+[20:24:59]     permutation seeg [global]: null mean 0.335 (SD 0.051), p = 0.0050  [45 s]
+[20:37:09]     permutation combined [within]: null mean 0.326 (SD 0.048), p = 0.0050  [730 s]
+[20:37:16]     permutation combined [global]: null mean 0.332 (SD 0.055), p = 0.0050  [8 s]
+[20:37:16]   translated SEEG (Eval B): balanced acc 0.456 (main 0.462)
+[20:37:16]   red flags: ['[runtime] 31.4 min > 20 min']; timings (s): {"model1_main": 1022.9, "permutations": 863.1, "model2": 0.0, "total": 1886.0}
+[20:37:17] rerun without post-error trials sub-05 done in 1886 s
+[20:37:17] Without post-error trials sub-06: 299 of 319 trials (removed 20); class counts {'4': 120, '6': 84, '8': 95}; outer CV LOSO, main folds held fixed (train/test): [(258, 41), (251, 48), (257, 42), (258, 41), (259, 40), (256, 43), (255, 44)]
+[20:37:17]   scalp    : balanced acc 0.489 (main 0.498), C per fold [0.1, 0.001, 0.1, 0.1, 0.01, 0.01, 0.1]
+[20:37:19]   seeg     : balanced acc 0.554 (main 0.546), C per fold [0.01, 0.01, 0.001, 0.01, 0.1, 0.01, 0.01]
+[20:37:21]   combined : balanced acc 0.559 (main 0.551), C per fold [0.01, 0.01, 0.01, 0.01, 0.01, 0.01, 0.001]
+[20:37:25]   seeg_matched (8 of 56 bipolar ch, 20 draws): mean 0.494 ± 0.035 (main 0.507)
+[20:37:59]     permutation scalp [within]: null mean 0.336 (SD 0.033), p = 0.0050  [35 s]
+[20:38:31]     permutation scalp [global]: null mean 0.329 (SD 0.035), p = 0.0050  [32 s]
+[20:39:38]     permutation seeg [within]: null mean 0.328 (SD 0.033), p = 0.0050  [66 s]
+[20:40:51]     permutation seeg [global]: null mean 0.332 (SD 0.035), p = 0.0050  [73 s]
+[20:41:52]     permutation combined [within]: null mean 0.332 (SD 0.029), p = 0.0050  [61 s]
+[20:42:53]     permutation combined [global]: null mean 0.333 (SD 0.034), p = 0.0050  [61 s]
+[20:42:53]   translated SEEG (Eval B): balanced acc 0.435 (main 0.445)
+[20:42:53]   red flags: none; timings (s): {"model1_main": 8.1, "permutations": 327.9, "model2": 0.1, "total": 336.1}
+[20:42:53] rerun without post-error trials sub-06 done in 336 s
+[20:42:53] Without post-error trials sub-07: 167 of 177 trials (removed 10); class counts {'4': 56, '6': 57, '8': 54}; outer CV LOSO, main folds held fixed (train/test): [(121, 46), (126, 41), (126, 41), (128, 39)]
+[20:42:53]   scalp    : balanced acc 0.483 (main 0.446), C per fold [0.01, 0.001, 0.001, 0.001]
+[20:42:53]   seeg     : balanced acc 0.482 (main 0.507), C per fold [0.001, 0.01, 0.01, 0.01]
+[20:42:54]   combined : balanced acc 0.512 (main 0.502), C per fold [0.001, 0.001, 0.01, 0.01]
+[20:42:55]   seeg_matched (6 of 56 bipolar ch, 20 draws): mean 0.440 ± 0.033 (main 0.444)
+[20:43:03]     permutation scalp [within]: null mean 0.336 (SD 0.047), p = 0.0050  [8 s]
+[20:43:11]     permutation scalp [global]: null mean 0.330 (SD 0.044), p = 0.0050  [8 s]
+[20:43:22]     permutation seeg [within]: null mean 0.317 (SD 0.040), p = 0.0050  [10 s]
+[20:43:32]     permutation seeg [global]: null mean 0.330 (SD 0.045), p = 0.0100  [10 s]
+[20:43:42]     permutation combined [within]: null mean 0.321 (SD 0.041), p = 0.0050  [11 s]
+[20:43:53]     permutation combined [global]: null mean 0.333 (SD 0.046), p = 0.0050  [11 s]
+[20:43:53]   translated SEEG (Eval B): balanced acc 0.431 (main 0.439)
+[20:43:53]   red flags: none; timings (s): {"model1_main": 1.9, "permutations": 58.6, "model2": 0.0, "total": 60.5}
+[20:43:53] rerun without post-error trials sub-07 done in 61 s
+[20:43:53] Without post-error trials sub-08: 130 of 147 trials (removed 17); class counts {'4': 43, '6': 45, '8': 42}; outer CV LOSO, main folds held fixed (train/test): [(104, 26), (92, 38), (98, 32), (96, 34)]
+[20:43:53]   scalp    : balanced acc 0.406 (main 0.417), C per fold [0.1, 0.1, 10.0, 1.0]
+[20:43:54]   seeg     : balanced acc 0.314 (main 0.443), C per fold [0.01, 0.01, 0.01, 0.01]
+[20:43:54]   combined : balanced acc 0.384 (main 0.425), C per fold [0.001, 0.001, 0.001, 0.001]
+[20:43:55]   seeg_matched (17 of 53 bipolar ch, 20 draws): mean 0.367 ± 0.027 (main 0.401)
+[20:44:04]     permutation scalp [within]: null mean 0.337 (SD 0.046), p = 0.0846  [9 s]
+[20:44:13]     permutation scalp [global]: null mean 0.331 (SD 0.049), p = 0.0547  [9 s]
+[20:44:22]     permutation seeg [within]: null mean 0.325 (SD 0.044), p = 0.5622  [9 s]
+[20:44:31]     permutation seeg [global]: null mean 0.326 (SD 0.051), p = 0.5920  [9 s]
+[20:44:41]     permutation combined [within]: null mean 0.330 (SD 0.047), p = 0.1493  [10 s]
+[20:44:50]     permutation combined [global]: null mean 0.327 (SD 0.051), p = 0.1393  [10 s]
+[20:44:51]   translated SEEG (Eval B): balanced acc 0.389 (main 0.404)
+[20:44:51]   red flags: none; timings (s): {"model1_main": 1.7, "permutations": 55.7, "model2": 0.0, "total": 57.4}
+[20:44:51] rerun without post-error trials sub-08 done in 57 s
+[20:44:51] Without post-error trials sub-09: 75 of 82 trials (removed 7); class counts {'4': 21, '6': 28, '8': 26}; outer CV StratifiedKFold(5), main folds held fixed (train/test): [(58, 17), (60, 15), (61, 14), (60, 15), (61, 14)]
+[20:44:51]   scalp    : balanced acc 0.316 (main 0.366), C per fold [0.001, 10.0, 0.1, 10.0, 10.0]
+[20:44:52]   seeg     : balanced acc 0.346 (main 0.283), C per fold [0.01, 0.01, 0.1, 0.001, 0.001]
+[20:44:52]   combined : balanced acc 0.352 (main 0.295), C per fold [0.001, 0.01, 0.001, 0.001, 0.01]
+[20:44:54]   seeg_matched (6 of 56 bipolar ch, 20 draws): mean 0.314 ± 0.077 (main 0.299)
+[20:45:10]     permutation scalp [within]: null mean 0.324 (SD 0.060), p = 0.5274  [16 s]
+[20:45:25]     permutation scalp [global]: null mean 0.336 (SD 0.062), p = 0.6219  [15 s]
+[20:45:43]     permutation seeg [within]: null mean 0.330 (SD 0.069), p = 0.4129  [18 s]
+[20:46:00]     permutation seeg [global]: null mean 0.327 (SD 0.064), p = 0.3333  [17 s]
+[20:46:18]     permutation combined [within]: null mean 0.323 (SD 0.067), p = 0.3184  [18 s]
+[20:46:36]     permutation combined [global]: null mean 0.324 (SD 0.065), p = 0.3085  [18 s]
+[20:46:36]   translated SEEG (Eval B): balanced acc 0.411 (main 0.401)
+[20:46:36]   red flags: none; timings (s): {"model1_main": 3.1, "permutations": 102.1, "model2": 0.0, "total": 105.2}
+[20:46:36] rerun without post-error trials sub-09 done in 105 s
+[20:46:36] sub-10: no main results, rerun without post-error trials skipped
+[20:46:36] Without post-error trials sub-11: 219 of 259 trials (removed 40); class counts {'4': 72, '6': 65, '8': 82}; outer CV LOSO, main folds held fixed (train/test): [(196, 23), (183, 36), (179, 40), (181, 38), (179, 40), (177, 42)]
+[20:46:37]   scalp    : balanced acc 0.366 (main 0.364), C per fold [0.01, 1.0, 0.01, 0.01, 0.001, 1.0]
+[20:46:38]   seeg     : balanced acc 0.532 (main 0.502), C per fold [0.01, 0.01, 0.01, 0.01, 0.1, 0.001]
+[20:46:39]   combined : balanced acc 0.511 (main 0.541), C per fold [0.01, 0.01, 0.01, 0.01, 0.1, 10.0]
+[20:46:41]   seeg_matched (19 of 21 bipolar ch, 20 draws): mean 0.532 ± 0.017 (main 0.527)
+[20:47:22]     permutation scalp [within]: null mean 0.333 (SD 0.036), p = 0.1940  [40 s]
+[20:48:01]     permutation scalp [global]: null mean 0.327 (SD 0.038), p = 0.1692  [40 s]
+[20:48:33]     permutation seeg [within]: null mean 0.315 (SD 0.034), p = 0.0050  [32 s]
+[20:49:05]     permutation seeg [global]: null mean 0.332 (SD 0.035), p = 0.0050  [31 s]
+[20:49:40]     permutation combined [within]: null mean 0.325 (SD 0.036), p = 0.0050  [35 s]
+[20:50:15]     permutation combined [global]: null mean 0.332 (SD 0.036), p = 0.0050  [36 s]
+[20:50:15]   translated SEEG (Eval B): balanced acc 0.321 (main 0.332)
+[20:50:15]   red flags: none; timings (s): {"model1_main": 5.6, "permutations": 214.0, "model2": 0.0, "total": 219.7}
+[20:50:15] rerun without post-error trials sub-11 done in 220 s
+[20:50:15] Without post-error trials sub-12: 240 of 269 trials (removed 29); class counts {'4': 88, '6': 71, '8': 81}; outer CV LOSO, main folds held fixed (train/test): [(196, 44), (204, 36), (196, 44), (202, 38), (199, 41), (203, 37)]
+[20:50:17]   scalp    : balanced acc 0.341 (main 0.399), C per fold [0.01, 1.0, 10.0, 0.001, 0.01, 0.1]
+[20:50:18]   seeg     : balanced acc 0.353 (main 0.362), C per fold [1.0, 0.1, 0.001, 10.0, 0.001, 0.001]
+[20:50:19]   combined : balanced acc 0.323 (main 0.415), C per fold [0.01, 0.001, 10.0, 0.1, 0.001, 0.01]
+[20:50:22]   seeg_matched (18 of 35 bipolar ch, 20 draws): mean 0.354 ± 0.025 (main 0.377)
+[20:51:00]     permutation scalp [within]: null mean 0.331 (SD 0.036), p = 0.3731  [38 s]
+[20:51:40]     permutation scalp [global]: null mean 0.336 (SD 0.037), p = 0.4229  [41 s]
+[20:52:14]     permutation seeg [within]: null mean 0.335 (SD 0.037), p = 0.3085  [33 s]
+[20:52:48]     permutation seeg [global]: null mean 0.333 (SD 0.034), p = 0.3035  [34 s]
+[20:53:24]     permutation combined [within]: null mean 0.329 (SD 0.039), p = 0.5522  [37 s]
+[20:54:01]     permutation combined [global]: null mean 0.334 (SD 0.037), p = 0.6468  [36 s]
+[20:54:01]   translated SEEG (Eval B): balanced acc 0.348 (main 0.393)
+[20:54:01]   red flags: none; timings (s): {"model1_main": 6.4, "permutations": 218.9, "model2": 0.0, "total": 225.4}
+[20:54:01] rerun without post-error trials sub-12 done in 225 s
+[20:54:01] Without post-error trials sub-13: 281 of 288 trials (removed 7); class counts {'4': 91, '6': 99, '8': 91}; outer CV LOSO, main folds held fixed (train/test): [(236, 45), (235, 46), (231, 50), (235, 46), (233, 48), (235, 46)]
+[20:54:02]   scalp    : balanced acc 0.502 (main 0.496), C per fold [0.1, 0.1, 0.01, 0.1, 0.01, 0.01]
+[20:54:03]   seeg     : balanced acc 0.588 (main 0.597), C per fold [0.001, 0.01, 0.001, 0.001, 0.01, 0.01]
+[20:54:04]   combined : balanced acc 0.553 (main 0.556), C per fold [0.01, 10.0, 1.0, 0.01, 0.01, 0.01]
+[20:54:07]   seeg_matched (18 of 49 bipolar ch, 20 draws): mean 0.520 ± 0.022 (main 0.525)
+[20:54:54]     permutation scalp [within]: null mean 0.330 (SD 0.034), p = 0.0050  [47 s]
+[20:55:41]     permutation scalp [global]: null mean 0.335 (SD 0.036), p = 0.0050  [47 s]
+[20:56:18]     permutation seeg [within]: null mean 0.335 (SD 0.033), p = 0.0050  [36 s]
+[20:56:55]     permutation seeg [global]: null mean 0.336 (SD 0.034), p = 0.0050  [38 s]
+[20:57:37]     permutation combined [within]: null mean 0.331 (SD 0.034), p = 0.0050  [41 s]
+[20:58:19]     permutation combined [global]: null mean 0.337 (SD 0.034), p = 0.0050  [42 s]
+[20:58:19]   translated SEEG (Eval B): balanced acc 0.468 (main 0.480)
+[20:58:19]   red flags: none; timings (s): {"model1_main": 6.6, "permutations": 251.3, "model2": 0.0, "total": 257.9}
+[20:58:19] rerun without post-error trials sub-13 done in 258 s
+[20:58:19] Without post-error trials sub-14: 304 of 347 trials (removed 43); class counts {'4': 117, '6': 97, '8': 90}; outer CV LOSO, main folds held fixed (train/test): [(262, 42), (265, 39), (264, 40), (269, 35), (272, 32), (263, 41), (266, 38), (267, 37)]
+[20:58:22]   scalp    : balanced acc 0.448 (main 0.443), C per fold [0.1, 0.1, 0.01, 0.01, 0.01, 0.001, 0.001, 0.01]
+[20:58:25]   seeg     : balanced acc 0.390 (main 0.418), C per fold [0.001, 1.0, 0.01, 10.0, 10.0, 0.001, 1.0, 10.0]
+[20:58:28]   combined : balanced acc 0.456 (main 0.421), C per fold [0.001, 0.01, 0.01, 0.001, 0.001, 0.001, 0.001, 0.01]
+[20:58:36]   seeg_matched (19 of 56 bipolar ch, 20 draws): mean 0.387 ± 0.029 (main 0.405)
+[21:00:14]     permutation scalp [within]: null mean 0.341 (SD 0.032), p = 0.0050  [99 s]
+[21:01:52]     permutation scalp [global]: null mean 0.331 (SD 0.030), p = 0.0050  [98 s]
+[21:03:41]     permutation seeg [within]: null mean 0.340 (SD 0.033), p = 0.0746  [108 s]
+[21:05:34]     permutation seeg [global]: null mean 0.332 (SD 0.034), p = 0.0398  [113 s]
+[21:07:25]     permutation combined [within]: null mean 0.345 (SD 0.032), p = 0.0050  [111 s]
+[21:09:18]     permutation combined [global]: null mean 0.333 (SD 0.033), p = 0.0050  [113 s]
+[21:09:18]   translated SEEG (Eval B): balanced acc 0.412 (main 0.390)
+[21:09:18]   red flags: none; timings (s): {"model1_main": 17.1, "permutations": 642.2, "model2": 0.1, "total": 659.4}
+[21:09:18] rerun without post-error trials sub-14 done in 659 s
+[21:09:18] Without post-error trials sub-15: 158 of 179 trials (removed 21); class counts {'4': 62, '6': 53, '8': 43}; outer CV LOSO, main folds held fixed (train/test): [(122, 36), (112, 46), (118, 40), (122, 36)]
+[21:09:19]   scalp    : balanced acc 0.354 (main 0.373), C per fold [1.0, 0.01, 10.0, 0.01]
+[21:09:19]   seeg     : balanced acc 0.462 (main 0.411), C per fold [0.1, 0.1, 10.0, 10.0]
+[21:09:19]   combined : balanced acc 0.409 (main 0.418), C per fold [10.0, 1.0, 1.0, 10.0]
+[21:09:20]   seeg_matched (21 of 56 bipolar ch, 20 draws): mean 0.417 ± 0.042 (main 0.404)
+[21:09:34]     permutation scalp [within]: null mean 0.320 (SD 0.040), p = 0.1940  [13 s]
+[21:09:47]     permutation scalp [global]: null mean 0.337 (SD 0.044), p = 0.3582  [14 s]
+[21:09:59]     permutation seeg [within]: null mean 0.328 (SD 0.042), p = 0.0050  [12 s]
+[21:10:12]     permutation seeg [global]: null mean 0.333 (SD 0.042), p = 0.0050  [12 s]
+[21:10:27]     permutation combined [within]: null mean 0.325 (SD 0.043), p = 0.0249  [15 s]
+[21:10:42]     permutation combined [global]: null mean 0.335 (SD 0.045), p = 0.0597  [15 s]
+[21:10:42]   translated SEEG (Eval B): balanced acc 0.343 (main 0.365)
+[21:10:42]   red flags: none; timings (s): {"model1_main": 2.2, "permutations": 81.7, "model2": 0.0, "total": 83.9}
+[21:10:42] rerun without post-error trials sub-15 done in 84 s
+[21:10:43] Step 6: wrote per_subject.csv (15 rows), group_summary.csv, fig_accuracy_per_subject.png, fig_seeg_vs_scalp.png, fig_translator_r_by_band.png, fig_posterr_check.png and fig_accuracy_without_posterr.png (if those ran), REPORT.md
+[21:11:15] Audit: 1 failed, 21 suspicious -> results/AUDIT.md

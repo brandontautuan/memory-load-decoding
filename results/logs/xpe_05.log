@@ -1,0 +1,18 @@
+[21:11:58] root <dataset folder>; subjects ['05']; mode=xpe; timing gate=relaxed
+[21:11:58] python 3.12.12, mne 1.13.2, scikit-learn 1.10.0, numpy 2.5.5, scipy 1.18.1, pandas 3.1.2, joblib 1.6.0, matplotlib 3.11.2
+[21:11:58] Without post-error trials sub-05: 110 of 121 trials (removed 11); class counts {'4': 41, '6': 40, '8': 29}; outer CV LOSO, main folds held fixed (train/test): [(72, 38), (78, 32), (70, 40)]
+[21:11:58]   scalp    : balanced acc 0.461 (main 0.458), C per fold [0.1, 0.01, 1.0]
+[21:11:58]   seeg     : balanced acc 0.509 (main 0.521), C per fold [0.01, 0.1, 0.01]
+[21:11:58]   combined : balanced acc 0.556 (main 0.548), C per fold [1.0, 0.01, 1.0]
+[21:12:00]   seeg_matched (18 of 28 bipolar ch, 20 draws): mean 0.489 ± 0.030 (main 0.484)
+[21:12:04]     permutation scalp [within]: null mean 0.328 (SD 0.048), p = 0.0050  [4 s]
+[21:12:08]     permutation scalp [global]: null mean 0.333 (SD 0.053), p = 0.0199  [4 s]
+[21:12:12]     permutation seeg [within]: null mean 0.332 (SD 0.052), p = 0.0050  [4 s]
+[21:12:17]     permutation seeg [global]: null mean 0.335 (SD 0.051), p = 0.0050  [4 s]
+[21:12:22]     permutation combined [within]: null mean 0.326 (SD 0.048), p = 0.0050  [5 s]
+[21:12:27]     permutation combined [global]: null mean 0.332 (SD 0.055), p = 0.0050  [5 s]
+[21:12:27]   translated SEEG (Eval B): balanced acc 0.456 (main 0.462)
+[21:12:27]   red flags: none; timings (s): {"model1_main": 1.9, "permutations": 27.0, "model2": 0.0, "total": 28.9}
+[21:12:27] rerun without post-error trials sub-05 done in 29 s
+[21:12:27] Step 6: wrote per_subject.csv (1 rows), group_summary.csv, fig_accuracy_per_subject.png, fig_seeg_vs_scalp.png, fig_translator_r_by_band.png, fig_posterr_check.png and fig_accuracy_without_posterr.png (if those ran), REPORT.md
+[21:12:28] Audit: 58 failed, 0 suspicious -> results/AUDIT.md

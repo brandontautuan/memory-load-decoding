@@ -1,0 +1,4 @@
+[09:02:07] root <dataset folder>; subjects ['01', '02', '03', '04', '05', '06', '07', '08', '09', '10', '11', '12', '13', '14', '15']; mode=report; timing gate=relaxed
+[09:02:07] python 3.12.12, mne 1.13.2, scikit-learn 1.10.0, numpy 2.5.5, scipy 1.18.1, pandas 3.1.2, joblib 1.6.0, matplotlib 3.11.2
+[09:02:08] Step 6: wrote per_subject.csv (15 rows), group_summary.csv, fig_accuracy_per_subject.png, fig_seeg_vs_scalp.png, fig_translator_r_by_band.png, fig_posterr_check.png and fig_accuracy_without_posterr.png (if those ran), REPORT.md
+[09:02:43] Audit: 1 failed, 20 suspicious -> results/AUDIT.md

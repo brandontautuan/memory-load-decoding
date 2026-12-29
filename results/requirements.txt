@@ -1,0 +1,12 @@
+# Package versions used for the ds004752 run (Python 3.12.12).
+# Make the environment OUTSIDE the dataset folder, or the audit counts its files as changes to the raw data, e.g.:
+#   python3.12 -m venv ~/venvs/ds004752
+#   ~/venvs/ds004752/bin/pip install -r results/requirements.txt
+# scikit-learn must be 1.10: train.py passes the C grid as alpha = 1/C, which older versions reject.
+mne==1.13.2
+scikit-learn==1.10.0
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.2
+joblib==1.6.0
+matplotlib==3.11.2

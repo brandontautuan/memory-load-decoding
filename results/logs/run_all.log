@@ -1,0 +1,439 @@
+[16:56:51] root <dataset folder>; subjects ['01', '02', '03', '04', '05', '06', '07', '08', '09', '10', '11', '12', '13', '14', '15']; mode=run
+[16:56:51] python 3.12.12, mne 1.13.2, scikit-learn 1.10.0, numpy 2.5.5, scipy 1.18.1, pandas 3.1.2, joblib 1.6.0, matplotlib 3.11.2
+[16:56:51] ===== sub-01 =====
+[16:56:51] Step 0/3: using existing cache cache/sub-01.npz (raw EDFs not re-read)
+[16:56:51]   scalp ref: ['linked ears (A1+A2)/2, A1/A2 dropped']; scalp channels 17: F3 F4 C3 C4 P3 P4 O1 O2 F7 F8 T3 T4 T5 T6 Fz Cz Pz
+[16:56:51]   SEEG: 48 SEEG contacts -> 42 bipolar; ECoG excluded [0]; unpaired contacts []; dropped by session intersection {'scalp': [], 'seeg': []}
+[16:56:51] Step 1: valid (all): 176 trials, class counts {4: 61, 6: 51, 8: 64}
+[16:56:51] Step 1: main (correct only): 163 trials, class counts {4: 61, 6: 47, 8: 55}
+[16:56:51]   drop log: {'all_paired': 200, 'artifact_flagged': 24, 'setsize0': 0, 'setsize0_also_artifact_flagged': 0, 'dropped_total': 24, 'valid': 176, 'dropped_incorrect_from_valid': 13, 'main_correct_only': 163}
+[16:56:52] Step 2: timing check verdict PASS: scalp {"encoding onset (1 s)": {"p": 0.000999000999000999, "peak_latency_s": 1.17, "peak_uV": -5.047356128692627}, "encoding offset (3 s)": {"p": 0.000999000999000999, "peak_latency_s": 3.31, "peak_uV": 3.271630048751831}, "probe onset (6 s)": {"p": 0.000999000999000999, "peak_latency_s": 6.165, "peak_uV": 4.56866979598999}}
+[16:56:52]         SEEG (22 ch): {"encoding onset (1 s)": {"p": 0.28771228771228774, "peak_latency_s": 1.12}, "encoding offset (3 s)": {"p": 0.2517482517482518, "peak_latency_s": 3.115}, "probe onset (6 s)": {"p": 0.5474525474525475, "peak_latency_s": 6.11}}
+[16:56:52] Step 4: CV LOSO; folds (train/test/overlap): [(121, 42, 0), (118, 45, 0), (126, 37, 0), (124, 39, 0)]
+[16:56:52]   scalp    : balanced acc 0.528 (85 features), C per fold [1.0, 0.01, 10.0, 0.01]
+[16:56:53]   seeg     : balanced acc 0.474 (210 features), C per fold [0.01, 0.1, 0.01, 1.0]
+[16:56:53]   combined : balanced acc 0.539 (295 features), C per fold [0.1, 0.1, 0.01, 0.01]
+[16:56:55]   seeg_matched (17 of 42 bipolar ch, 20 draws): mean 0.462 ± 0.030
+[16:56:56]   SEEG high-gamma 70-150 Hz only (secondary): 0.453
+[16:57:06]     permutation scalp [within]: null mean 0.365 (SD 0.039), p = 0.0050  [11 s]
+[16:57:17]     permutation scalp [global]: null mean 0.333 (SD 0.043), p = 0.0050  [11 s]
+[16:57:30]     permutation seeg [within]: null mean 0.365 (SD 0.035), p = 0.0050  [13 s]
+[16:57:42]     permutation seeg [global]: null mean 0.330 (SD 0.046), p = 0.0050  [12 s]
+[16:57:56]     permutation combined [within]: null mean 0.361 (SD 0.035), p = 0.0050  [14 s]
+[16:58:10]     permutation combined [global]: null mean 0.329 (SD 0.049), p = 0.0050  [14 s]
+[16:58:11]   4_vs_8 (correct only): n=116 {4: 61, 8: 55} -> scalp 0.613, SEEG 0.649, combined 0.711
+[16:58:11]   all valid trials (incl. incorrect): n=176 {4: 61, 6: 51, 8: 64} -> scalp 0.548, SEEG 0.480, combined 0.546
+[16:58:11]   excluding post-error trials (correct only): n=155 {4: 53, 6: 47, 8: 55} -> scalp 0.496, SEEG 0.454, combined 0.494
+[16:58:11] Step 5: translator alpha per fold [100.0, 316.22776601683796, 316.22776601683796, 316.22776601683796]; median held-out r 210 targets: 0.211 (shuffled-pair baseline 0.126)
+[16:58:11]     delta    : median r 0.218 vs shuffled 0.180; frac targets above baseline 0.74
+[16:58:11]     theta    : median r 0.302 vs shuffled 0.182; frac targets above baseline 0.95
+[16:58:11]     alpha    : median r 0.275 vs shuffled 0.102; frac targets above baseline 0.95
+[16:58:11]     beta     : median r 0.214 vs shuffled 0.131; frac targets above baseline 0.79
+[16:58:11]     lowgamma : median r 0.122 vs shuffled 0.043; frac targets above baseline 0.74
+[16:58:11]   Eval B: classifier trained on real SEEG, tested on translated SEEG: balanced acc 0.395 (scalp 0.528, real SEEG 0.474)
+[16:58:11] Red flags: none
+[16:58:11] Timings (s): {"load+features": 0.0, "timing_check": 0.6, "model1_main": 3.5, "permutations": 74.4, "model1_secondary": 0.6, "model2": 0.4, "total": 79.5}
+[16:58:11] sub-01 finished in 80 s
+[16:58:11] ===== sub-02 =====
+[16:58:11] Step 0/3: loading EDFs, cutting trials, preprocessing, caching
+[16:58:20]   sub-02 ses-01: 49 paired trials, scalp 6 ch @ 200 Hz, SEEG 64 contacts -> 56 bipolar @ 2000 Hz (ECoG excluded 0), 8.8 s
+[16:58:26]   sub-02 ses-02: 47 paired trials, scalp 6 ch @ 200 Hz, SEEG 64 contacts -> 56 bipolar @ 2000 Hz (ECoG excluded 0), 6.6 s
+[16:58:34]   sub-02 ses-03: 50 paired trials, scalp 6 ch @ 200 Hz, SEEG 64 contacts -> 56 bipolar @ 2000 Hz (ECoG excluded 0), 7.6 s
+[16:58:41]   sub-02 ses-04: 48 paired trials, scalp 6 ch @ 200 Hz, SEEG 64 contacts -> 56 bipolar @ 2000 Hz (ECoG excluded 0), 7.0 s
+[16:58:48]   sub-02 ses-05: 46 paired trials, scalp 6 ch @ 200 Hz, SEEG 64 contacts -> 56 bipolar @ 2000 Hz (ECoG excluded 0), 6.9 s
+[16:58:56]   sub-02 ses-06: 50 paired trials, scalp 6 ch @ 200 Hz, SEEG 64 contacts -> 56 bipolar @ 2000 Hz (ECoG excluded 0), 7.9 s
+[16:59:03]   sub-02 ses-07: 49 paired trials, scalp 6 ch @ 200 Hz, SEEG 64 contacts -> 56 bipolar @ 2000 Hz (ECoG excluded 0), 7.5 s
+[16:59:06]   scalp ref: ['linked ears (A1+A2)/2, A1/A2 dropped']; scalp channels 6: F3 F4 C3 C4 O1 O2
+[16:59:06]   SEEG: 64 SEEG contacts -> 56 bipolar; ECoG excluded [0]; unpaired contacts []; dropped by session intersection {'scalp': [], 'seeg': []}
+[16:59:06] Step 1: valid (all): 319 trials, class counts {4: 126, 6: 96, 8: 97}
+[16:59:06] Step 1: main (correct only): 273 trials, class counts {4: 120, 6: 78, 8: 75}
+[16:59:06]   drop log: {'all_paired': 339, 'artifact_flagged': 20, 'setsize0': 0, 'setsize0_also_artifact_flagged': 0, 'dropped_total': 20, 'valid': 319, 'dropped_incorrect_from_valid': 46, 'main_correct_only': 273}
+[16:59:07] Step 2: timing check verdict PASS: scalp {"encoding onset (1 s)": {"p": 0.000999000999000999, "peak_latency_s": 1.05, "peak_uV": -2.4547252655029297}, "encoding offset (3 s)": {"p": 0.000999000999000999, "peak_latency_s": 3.225, "peak_uV": 7.704784393310547}, "probe onset (6 s)": {"p": 0.000999000999000999, "peak_latency_s": 6.155, "peak_uV": 2.4242942333221436}}
+[16:59:07]         SEEG (35 ch): {"encoding onset (1 s)": {"p": 0.015984015984015984, "peak_latency_s": 1.415}, "encoding offset (3 s)": {"p": 0.023976023976023976, "peak_latency_s": 3.16}, "probe onset (6 s)": {"p": 0.000999000999000999, "peak_latency_s": 6.42}}
+[16:59:07] Step 4: CV LOSO; folds (train/test/overlap): [(230, 43, 0), (234, 39, 0), (240, 33, 0), (235, 38, 0), (234, 39, 0), (233, 40, 0), (232, 41, 0)]
+[16:59:08]   scalp    : balanced acc 0.449 (30 features), C per fold [0.1, 0.001, 0.001, 0.001, 0.001, 0.001, 0.001]
+[16:59:10]   seeg     : balanced acc 0.422 (280 features), C per fold [0.01, 0.01, 0.01, 0.01, 0.01, 0.001, 1.0]
+[16:59:11]   combined : balanced acc 0.463 (310 features), C per fold [0.01, 0.001, 0.01, 0.001, 0.001, 0.001, 0.001]
+[16:59:14]   seeg_matched (6 of 56 bipolar ch, 20 draws): mean 0.392 ± 0.028
+[16:59:15]   SEEG high-gamma 70-150 Hz only (secondary): 0.353
+[16:59:53]     permutation scalp [within]: null mean 0.335 (SD 0.032), p = 0.0050  [38 s]
+[17:00:31]     permutation scalp [global]: null mean 0.330 (SD 0.040), p = 0.0050  [38 s]
+[17:01:30]     permutation seeg [within]: null mean 0.333 (SD 0.033), p = 0.0100  [59 s]
+[17:02:26]     permutation seeg [global]: null mean 0.331 (SD 0.033), p = 0.0100  [56 s]
+[17:03:22]     permutation combined [within]: null mean 0.334 (SD 0.032), p = 0.0050  [56 s]
+[17:04:21]     permutation combined [global]: null mean 0.333 (SD 0.032), p = 0.0050  [58 s]
+[17:04:23]   4_vs_8 (correct only): n=195 {4: 120, 8: 75} -> scalp 0.670, SEEG 0.677, combined 0.688
+[17:04:23]   all valid trials (incl. incorrect): n=319 {4: 126, 6: 96, 8: 97} -> scalp 0.472, SEEG 0.447, combined 0.455
+[17:04:23]   excluding post-error trials (correct only): n=235 {4: 82, 6: 78, 8: 75} -> scalp 0.453, SEEG 0.405, combined 0.433
+[17:04:24] Step 5: translator alpha per fold [100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0]; median held-out r 280 targets: 0.142 (shuffled-pair baseline 0.105)
+[17:04:24]     delta    : median r 0.113 vs shuffled 0.084; frac targets above baseline 0.64
+[17:04:24]     theta    : median r 0.153 vs shuffled 0.109; frac targets above baseline 0.82
+[17:04:24]     alpha    : median r 0.128 vs shuffled 0.114; frac targets above baseline 0.62
+[17:04:24]     beta     : median r 0.181 vs shuffled 0.129; frac targets above baseline 0.79
+[17:04:24]     lowgamma : median r 0.141 vs shuffled 0.058; frac targets above baseline 0.86
+[17:04:24]   Eval B: classifier trained on real SEEG, tested on translated SEEG: balanced acc 0.417 (scalp 0.449, real SEEG 0.422)
+[17:04:24] Red flags: none
+[17:04:24] Timings (s): {"load+features": 54.9, "timing_check": 1.1, "model1_main": 8.5, "permutations": 305.2, "model1_secondary": 2.4, "model2": 0.7, "total": 372.9}
+[17:04:24] sub-02 finished in 373 s
+[17:04:24] ===== sub-03 =====
+[17:04:24] Step 0/3: loading EDFs, cutting trials, preprocessing, caching
+[17:04:29]   sub-03 ses-01: 47 paired trials, scalp 6 ch @ 200 Hz, SEEG 40 contacts -> 35 bipolar @ 2000 Hz (ECoG excluded 0), 4.9 s
+[17:04:33]   sub-03 ses-02: 50 paired trials, scalp 6 ch @ 200 Hz, SEEG 40 contacts -> 35 bipolar @ 2000 Hz (ECoG excluded 0), 4.7 s
+[17:04:38]   sub-03 ses-03: 50 paired trials, scalp 6 ch @ 200 Hz, SEEG 40 contacts -> 35 bipolar @ 2000 Hz (ECoG excluded 0), 4.7 s
+[17:04:39]   scalp ref: ['linked ears (A1+A2)/2, A1/A2 dropped']; scalp channels 6: F3 F4 C3 C4 O1 O2
+[17:04:39]   SEEG: 40 SEEG contacts -> 35 bipolar; ECoG excluded [0]; unpaired contacts []; dropped by session intersection {'scalp': [], 'seeg': []}
+[17:04:39] Step 1: valid (all): 134 trials, class counts {4: 44, 6: 46, 8: 44}
+[17:04:39] Step 1: main (correct only): 124 trials, class counts {4: 43, 6: 43, 8: 38}
+[17:04:39]   drop log: {'all_paired': 147, 'artifact_flagged': 13, 'setsize0': 0, 'setsize0_also_artifact_flagged': 0, 'dropped_total': 13, 'valid': 134, 'dropped_incorrect_from_valid': 10, 'main_correct_only': 124}
+[17:04:39] Step 2: timing check verdict PASS: scalp {"encoding onset (1 s)": {"p": 0.000999000999000999, "peak_latency_s": 1.05, "peak_uV": -4.047348499298096}, "encoding offset (3 s)": {"p": 0.000999000999000999, "peak_latency_s": 3.145, "peak_uV": -4.247920989990234}, "probe onset (6 s)": {"p": 0.000999000999000999, "peak_latency_s": 6.17, "peak_uV": 3.0894134044647217}}
+[17:04:39]         SEEG (25 ch): {"encoding onset (1 s)": {"p": 0.000999000999000999, "peak_latency_s": 1.145}, "encoding offset (3 s)": {"p": 0.005994005994005994, "peak_latency_s": 3.27}, "probe onset (6 s)": {"p": 0.000999000999000999, "peak_latency_s": 6.22}}
+[17:04:39] Step 4: CV LOSO; folds (train/test/overlap): [(84, 40, 0), (87, 37, 0), (77, 47, 0)]
+[17:04:39]   scalp    : balanced acc 0.355 (30 features), C per fold [0.001, 1.0, 10.0]
+[17:04:40]   seeg     : balanced acc 0.376 (175 features), C per fold [0.1, 1.0, 10.0]
+[17:04:40]   combined : balanced acc 0.381 (205 features), C per fold [0.001, 0.1, 0.01]
+[17:04:40]   seeg_matched (6 of 35 bipolar ch, 20 draws): mean 0.369 ± 0.033
+[17:04:40]   SEEG high-gamma 70-150 Hz only (secondary): 0.381
+[17:04:44]     permutation scalp [within]: null mean 0.344 (SD 0.049), p = 0.4229  [4 s]
+[17:04:48]     permutation scalp [global]: null mean 0.332 (SD 0.044), p = 0.3085  [4 s]
+[17:04:52]     permutation seeg [within]: null mean 0.330 (SD 0.048), p = 0.1741  [4 s]
+[17:04:56]     permutation seeg [global]: null mean 0.330 (SD 0.047), p = 0.1940  [4 s]
+[17:05:00]     permutation combined [within]: null mean 0.333 (SD 0.047), p = 0.1791  [4 s]
+[17:05:04]     permutation combined [global]: null mean 0.330 (SD 0.044), p = 0.1045  [4 s]
+[17:05:05]   4_vs_8 (correct only): n=81 {4: 43, 8: 38} -> scalp 0.625, SEEG 0.585, combined 0.621
+[17:05:05]   all valid trials (incl. incorrect): n=134 {4: 44, 6: 46, 8: 44} -> scalp 0.383, SEEG 0.365, combined 0.379
+[17:05:05]   excluding post-error trials (correct only): n=115 {4: 34, 6: 43, 8: 38} -> scalp 0.371, SEEG 0.381, combined 0.402
+[17:05:05] Step 5: translator alpha per fold [316.22776601683796, 316.22776601683796, 316.22776601683796]; median held-out r 175 targets: 0.170 (shuffled-pair baseline 0.027)
+[17:05:05]     delta    : median r 0.160 vs shuffled 0.035; frac targets above baseline 0.83
+[17:05:05]     theta    : median r 0.217 vs shuffled 0.055; frac targets above baseline 0.94
+[17:05:05]     alpha    : median r 0.276 vs shuffled 0.041; frac targets above baseline 0.97
+[17:05:05]     beta     : median r 0.110 vs shuffled 0.005; frac targets above baseline 0.80
+[17:05:05]     lowgamma : median r 0.053 vs shuffled 0.027; frac targets above baseline 0.57
+[17:05:05]   Eval B: classifier trained on real SEEG, tested on translated SEEG: balanced acc 0.331 (scalp 0.355, real SEEG 0.376)
+[17:05:05] Red flags: none
+[17:05:05] Timings (s): {"load+features": 15.0, "timing_check": 0.5, "model1_main": 1.0, "permutations": 24.1, "model1_secondary": 0.2, "model2": 0.2, "total": 41.0}
+[17:05:05] sub-03 finished in 41 s
+[17:05:05] ===== sub-04 =====
+[17:05:05] Step 0/3: loading EDFs, cutting trials, preprocessing, caching
+[17:05:12]   sub-04 ses-01: 49 paired trials, scalp 17 ch @ 200 Hz, SEEG 64 contacts -> 56 bipolar @ 2000 Hz (ECoG excluded 0), 7.6 s
+[17:05:19]   sub-04 ses-02: 50 paired trials, scalp 17 ch @ 200 Hz, SEEG 64 contacts -> 56 bipolar @ 2000 Hz (ECoG excluded 0), 6.6 s
+[17:05:20]   scalp ref: ['linked ears (A1+A2)/2, A1/A2 dropped']; scalp channels 17: F3 F4 C3 C4 P3 P4 O1 O2 F7 F8 T3 T4 T5 T6 Fz Cz Pz
+[17:05:20]   SEEG: 64 SEEG contacts -> 56 bipolar; ECoG excluded [0]; unpaired contacts []; dropped by session intersection {'scalp': [], 'seeg': []}
+[17:05:20] Step 1: valid (all): 94 trials, class counts {4: 36, 6: 31, 8: 27}
+[17:05:20] Step 1: main (correct only): 89 trials, class counts {4: 36, 6: 29, 8: 24}
+[17:05:20]   drop log: {'all_paired': 99, 'artifact_flagged': 5, 'setsize0': 0, 'setsize0_also_artifact_flagged': 0, 'dropped_total': 5, 'valid': 94, 'dropped_incorrect_from_valid': 5, 'main_correct_only': 89}
+[17:05:20] Step 2: timing check verdict FAIL: scalp {"encoding onset (1 s)": {"p": 0.001998001998001998, "peak_latency_s": 1.05, "peak_uV": 3.2871220111846924}, "encoding offset (3 s)": {"p": 0.5444555444555444, "peak_latency_s": 3.305, "peak_uV": 1.5314666032791138}, "probe onset (6 s)": {"p": 0.000999000999000999, "peak_latency_s": 6.4, "peak_uV": 5.354377746582031}}
+[17:05:20]         SEEG (29 ch): {"encoding onset (1 s)": {"p": 0.000999000999000999, "peak_latency_s": 1.145}, "encoding offset (3 s)": {"p": 0.5844155844155844, "peak_latency_s": 3.255}, "probe onset (6 s)": {"p": 0.000999000999000999, "peak_latency_s": 6.42}}
+[17:05:20] sub-04 finished in 15 s
+[17:05:20] ===== sub-05 =====
+[17:05:20] Step 0/3: loading EDFs, cutting trials, preprocessing, caching
+[17:05:23]   sub-05 ses-01: 50 paired trials, scalp 18 ch @ 200 Hz, SEEG 32 contacts -> 28 bipolar @ 2000 Hz (ECoG excluded 0), 3.2 s
+[17:05:26]   sub-05 ses-02: 50 paired trials, scalp 18 ch @ 200 Hz, SEEG 32 contacts -> 28 bipolar @ 2000 Hz (ECoG excluded 0), 3.1 s
+[17:05:29]   sub-05 ses-03: 50 paired trials, scalp 18 ch @ 200 Hz, SEEG 32 contacts -> 28 bipolar @ 2000 Hz (ECoG excluded 0), 3.2 s
+[17:05:30]   scalp ref: ['linked ears (A1+A2)/2, A1/A2 dropped']; scalp channels 18: Fp1 Fp2 F3 F4 C3 C4 P3 P4 O1 O2 F7 F8 T4 T5 T6 Fz Cz Pz
+[17:05:30]   SEEG: 32 SEEG contacts -> 28 bipolar; ECoG excluded [0]; unpaired contacts []; dropped by session intersection {'scalp': [], 'seeg': []}
+[17:05:30] Step 1: valid (all): 133 trials, class counts {4: 52, 6: 46, 8: 35}
+[17:05:30] Step 1: main (correct only): 121 trials, class counts {4: 52, 6: 40, 8: 29}
+[17:05:30]   drop log: {'all_paired': 150, 'artifact_flagged': 17, 'setsize0': 0, 'setsize0_also_artifact_flagged': 0, 'dropped_total': 17, 'valid': 133, 'dropped_incorrect_from_valid': 12, 'main_correct_only': 121}
+[17:05:30] Step 2: timing check verdict PASS: scalp {"encoding onset (1 s)": {"p": 0.000999000999000999, "peak_latency_s": 1.095, "peak_uV": -6.105679988861084}, "encoding offset (3 s)": {"p": 0.000999000999000999, "peak_latency_s": 3.185, "peak_uV": -5.366984844207764}, "probe onset (6 s)": {"p": 0.000999000999000999, "peak_latency_s": 6.41, "peak_uV": -8.628894805908203}}
+[17:05:30]         SEEG (16 ch): {"encoding onset (1 s)": {"p": 0.000999000999000999, "peak_latency_s": 1.255}, "encoding offset (3 s)": {"p": 0.06893106893106893, "peak_latency_s": 3.255}, "probe onset (6 s)": {"p": 0.005994005994005994, "peak_latency_s": 6.155}}
+[17:05:30] Step 4: CV LOSO; folds (train/test/overlap): [(81, 40, 0), (83, 38, 0), (78, 43, 0)]
+[17:05:31]   scalp    : balanced acc 0.458 (90 features), C per fold [0.001, 0.01, 10.0]
+[17:05:31]   seeg     : balanced acc 0.521 (140 features), C per fold [0.01, 0.1, 0.01]
+[17:05:31]   combined : balanced acc 0.548 (230 features), C per fold [1.0, 1.0, 1.0]
+[17:05:31]   seeg_matched (18 of 28 bipolar ch, 20 draws): mean 0.484 ± 0.026
+[17:05:31]   SEEG high-gamma 70-150 Hz only (secondary): 0.440
+[17:05:35]     permutation scalp [within]: null mean 0.331 (SD 0.047), p = 0.0100  [4 s]
+[17:05:40]     permutation scalp [global]: null mean 0.328 (SD 0.051), p = 0.0100  [4 s]
+[17:05:44]     permutation seeg [within]: null mean 0.330 (SD 0.051), p = 0.0050  [4 s]
+[17:05:48]     permutation seeg [global]: null mean 0.326 (SD 0.052), p = 0.0050  [4 s]
+[17:05:53]     permutation combined [within]: null mean 0.333 (SD 0.046), p = 0.0050  [5 s]
+[17:05:57]     permutation combined [global]: null mean 0.327 (SD 0.050), p = 0.0050  [5 s]
+[17:05:58]   4_vs_8 (correct only): n=81 {4: 52, 8: 29} -> scalp 0.670, SEEG 0.768, combined 0.697
+[17:05:58]   all valid trials (incl. incorrect): n=133 {4: 52, 6: 46, 8: 35} -> scalp 0.445, SEEG 0.532, combined 0.507
+[17:05:58]   excluding post-error trials (correct only): n=110 {4: 41, 6: 40, 8: 29} -> scalp 0.461, SEEG 0.509, combined 0.556
+[17:05:58] Step 5: translator alpha per fold [316.22776601683796, 100.0, 316.22776601683796]; median held-out r 140 targets: 0.336 (shuffled-pair baseline 0.068)
+[17:05:58]     delta    : median r 0.292 vs shuffled 0.059; frac targets above baseline 0.89
+[17:05:58]     theta    : median r 0.338 vs shuffled 0.091; frac targets above baseline 0.96
+[17:05:58]     alpha    : median r 0.321 vs shuffled 0.083; frac targets above baseline 0.93
+[17:05:58]     beta     : median r 0.303 vs shuffled 0.056; frac targets above baseline 0.89
+[17:05:58]     lowgamma : median r 0.381 vs shuffled 0.064; frac targets above baseline 0.93
+[17:05:58]   Eval B: classifier trained on real SEEG, tested on translated SEEG: balanced acc 0.462 (scalp 0.458, real SEEG 0.521)
+[17:05:58] Red flags: none
+[17:05:58] Timings (s): {"load+features": 9.9, "timing_check": 0.5, "model1_main": 1.0, "permutations": 26.1, "model1_secondary": 0.2, "model2": 0.2, "total": 37.9}
+[17:05:58] sub-05 finished in 38 s
+[17:05:58] ===== sub-06 =====
+[17:05:58] Step 0/3: loading EDFs, cutting trials, preprocessing, caching
+[17:06:05]   sub-06 ses-01: 50 paired trials, scalp 8 ch @ 200 Hz, SEEG 64 contacts -> 56 bipolar @ 2000 Hz (ECoG excluded 0), 7.1 s
+[17:06:12]   sub-06 ses-02: 50 paired trials, scalp 8 ch @ 200 Hz, SEEG 64 contacts -> 56 bipolar @ 2000 Hz (ECoG excluded 0), 6.8 s
+[17:06:18]   sub-06 ses-03: 49 paired trials, scalp 8 ch @ 200 Hz, SEEG 64 contacts -> 56 bipolar @ 2000 Hz (ECoG excluded 0), 6.2 s
+[17:06:25]   sub-06 ses-04: 50 paired trials, scalp 8 ch @ 200 Hz, SEEG 64 contacts -> 56 bipolar @ 2000 Hz (ECoG excluded 0), 6.8 s
+[17:06:31]   sub-06 ses-05: 50 paired trials, scalp 8 ch @ 200 Hz, SEEG 64 contacts -> 56 bipolar @ 2000 Hz (ECoG excluded 0), 6.4 s
+[17:06:38]   sub-06 ses-06: 50 paired trials, scalp 8 ch @ 200 Hz, SEEG 64 contacts -> 56 bipolar @ 2000 Hz (ECoG excluded 0), 6.8 s
+[17:06:45]   sub-06 ses-07: 50 paired trials, scalp 8 ch @ 200 Hz, SEEG 64 contacts -> 56 bipolar @ 2000 Hz (ECoG excluded 0), 6.4 s
+[17:06:47]   scalp ref: ['linked ears (A1+A2)/2, A1/A2 dropped']; scalp channels 8: Fp1 Fp2 F3 F4 C3 C4 O1 O2
+[17:06:47]   SEEG: 64 SEEG contacts -> 56 bipolar; ECoG excluded [0]; unpaired contacts []; dropped by session intersection {'scalp': [], 'seeg': []}
+[17:06:47]   NOTE ses-04 ieeg: header start time '10.28.60' -> '10.28.59' in copy cache/fixed/sub-06_ses-04_task-verbalWM_run-01_ieeg.edf (original untouched)
+[17:06:47] Step 1: valid (all): 338 trials, class counts {4: 141, 6: 93, 8: 104}
+[17:06:47] Step 1: main (correct only): 319 trials, class counts {4: 140, 6: 84, 8: 95}
+[17:06:47]   drop log: {'all_paired': 349, 'artifact_flagged': 11, 'setsize0': 0, 'setsize0_also_artifact_flagged': 0, 'dropped_total': 11, 'valid': 338, 'dropped_incorrect_from_valid': 19, 'main_correct_only': 319}
+[17:06:48] Step 2: timing check verdict PASS: scalp {"encoding onset (1 s)": {"p": 0.000999000999000999, "peak_latency_s": 1.075, "peak_uV": -4.655977249145508}, "encoding offset (3 s)": {"p": 0.000999000999000999, "peak_latency_s": 3.32, "peak_uV": 2.8069663047790527}, "probe onset (6 s)": {"p": 0.000999000999000999, "peak_latency_s": 6.225, "peak_uV": 4.510942459106445}}
+[17:06:48]         SEEG (27 ch): {"encoding onset (1 s)": {"p": 0.003996003996003996, "peak_latency_s": 1.39}, "encoding offset (3 s)": {"p": 0.2997002997002997, "peak_latency_s": 3.315}, "probe onset (6 s)": {"p": 0.000999000999000999, "peak_latency_s": 6.355}}
+[17:06:48] Step 4: CV LOSO; folds (train/test/overlap): [(274, 45, 0), (270, 49, 0), (274, 45, 0), (274, 45, 0), (275, 44, 0), (273, 46, 0), (274, 45, 0)]
+[17:06:48]   scalp    : balanced acc 0.498 (40 features), C per fold [0.1, 0.01, 0.1, 0.1, 0.01, 0.1, 0.1]
+[17:06:50]   seeg     : balanced acc 0.546 (280 features), C per fold [0.01, 0.01, 0.001, 0.01, 0.1, 0.01, 0.01]
+[17:06:52]   combined : balanced acc 0.551 (320 features), C per fold [0.01, 0.01, 0.01, 0.01, 0.1, 0.01, 0.1]
+[17:06:55]   seeg_matched (8 of 56 bipolar ch, 20 draws): mean 0.507 ± 0.036
+[17:06:56]   SEEG high-gamma 70-150 Hz only (secondary): 0.420
+[17:07:24]     permutation scalp [within]: null mean 0.329 (SD 0.035), p = 0.0050  [28 s]
+[17:07:52]     permutation scalp [global]: null mean 0.333 (SD 0.036), p = 0.0050  [28 s]
+[17:08:52]     permutation seeg [within]: null mean 0.333 (SD 0.033), p = 0.0050  [60 s]
+[17:09:51]     permutation seeg [global]: null mean 0.332 (SD 0.034), p = 0.0050  [59 s]
+[17:10:51]     permutation combined [within]: null mean 0.332 (SD 0.034), p = 0.0050  [59 s]
+[17:11:52]     permutation combined [global]: null mean 0.332 (SD 0.034), p = 0.0050  [61 s]
+[17:11:54]   4_vs_8 (correct only): n=235 {4: 140, 8: 95} -> scalp 0.641, SEEG 0.786, combined 0.812
+[17:11:54]   all valid trials (incl. incorrect): n=338 {4: 141, 6: 93, 8: 104} -> scalp 0.499, SEEG 0.546, combined 0.533
+[17:11:54]   excluding post-error trials (correct only): n=299 {4: 120, 6: 84, 8: 95} -> scalp 0.489, SEEG 0.554, combined 0.559
+[17:11:55] Step 5: translator alpha per fold [316.22776601683796, 316.22776601683796, 316.22776601683796, 100.0, 316.22776601683796, 316.22776601683796, 316.22776601683796]; median held-out r 280 targets: 0.260 (shuffled-pair baseline 0.070)
+[17:11:55]     delta    : median r 0.244 vs shuffled 0.031; frac targets above baseline 0.95
+[17:11:55]     theta    : median r 0.422 vs shuffled 0.101; frac targets above baseline 1.00
+[17:11:55]     alpha    : median r 0.350 vs shuffled 0.107; frac targets above baseline 0.98
+[17:11:55]     beta     : median r 0.238 vs shuffled 0.086; frac targets above baseline 0.93
+[17:11:55]     lowgamma : median r 0.111 vs shuffled 0.032; frac targets above baseline 0.88
+[17:11:55]   Eval B: classifier trained on real SEEG, tested on translated SEEG: balanced acc 0.445 (scalp 0.498, real SEEG 0.546)
+[17:11:55] Red flags: none
+[17:11:55] Timings (s): {"load+features": 48.6, "timing_check": 1.1, "model1_main": 8.1, "permutations": 296.0, "model1_secondary": 2.2, "model2": 0.8, "total": 356.8}
+[17:11:55] sub-06 finished in 357 s
+[17:11:55] ===== sub-07 =====
+[17:11:55] Step 0/3: loading EDFs, cutting trials, preprocessing, caching
+[17:12:02]   sub-07 ses-01: 49 paired trials, scalp 6 ch @ 200 Hz, SEEG 64 contacts -> 56 bipolar @ 2000 Hz (ECoG excluded 0), 7.7 s
+[17:12:09]   sub-07 ses-02: 48 paired trials, scalp 6 ch @ 200 Hz, SEEG 64 contacts -> 56 bipolar @ 2000 Hz (ECoG excluded 0), 6.2 s
+[17:12:15]   sub-07 ses-03: 50 paired trials, scalp 6 ch @ 200 Hz, SEEG 64 contacts -> 56 bipolar @ 2000 Hz (ECoG excluded 0), 6.7 s
+[17:12:22]   sub-07 ses-04: 50 paired trials, scalp 6 ch @ 200 Hz, SEEG 64 contacts -> 56 bipolar @ 2000 Hz (ECoG excluded 0), 6.9 s
+[17:12:23]   scalp ref: ['linked ears (A1+A2)/2, A1/A2 dropped']; scalp channels 6: F3 F4 C3 C4 O1 O2
+[17:12:23]   SEEG: 64 SEEG contacts -> 56 bipolar; ECoG excluded [0]; unpaired contacts []; dropped by session intersection {'scalp': [], 'seeg': []}
+[17:12:23] Step 1: valid (all): 186 trials, class counts {4: 66, 6: 62, 8: 58}
+[17:12:23] Step 1: main (correct only): 177 trials, class counts {4: 66, 6: 57, 8: 54}
+[17:12:23]   drop log: {'all_paired': 197, 'artifact_flagged': 11, 'setsize0': 0, 'setsize0_also_artifact_flagged': 0, 'dropped_total': 11, 'valid': 186, 'dropped_incorrect_from_valid': 9, 'main_correct_only': 177}
+[17:12:24] Step 2: timing check verdict PASS: scalp {"encoding onset (1 s)": {"p": 0.000999000999000999, "peak_latency_s": 1.2, "peak_uV": 5.798306941986084}, "encoding offset (3 s)": {"p": 0.000999000999000999, "peak_latency_s": 3.19, "peak_uV": 4.990764141082764}, "probe onset (6 s)": {"p": 0.000999000999000999, "peak_latency_s": 6.375, "peak_uV": 2.954355478286743}}
+[17:12:24]         SEEG (27 ch): {"encoding onset (1 s)": {"p": 0.03396603396603397, "peak_latency_s": 1.23}, "encoding offset (3 s)": {"p": 0.4985014985014985, "peak_latency_s": 3.4}, "probe onset (6 s)": {"p": 0.017982017982017984, "peak_latency_s": 6.105}}
+[17:12:24] Step 4: CV LOSO; folds (train/test/overlap): [(130, 47, 0), (136, 41, 0), (132, 45, 0), (133, 44, 0)]
+[17:12:24]   scalp    : balanced acc 0.446 (30 features), C per fold [0.001, 0.01, 0.001, 0.001]
+[17:12:25]   seeg     : balanced acc 0.507 (280 features), C per fold [0.001, 0.001, 0.01, 0.01]
+[17:12:25]   combined : balanced acc 0.502 (310 features), C per fold [0.001, 0.01, 0.01, 0.01]
+[17:12:26]   seeg_matched (6 of 56 bipolar ch, 20 draws): mean 0.444 ± 0.041
+[17:12:26]   SEEG high-gamma 70-150 Hz only (secondary): 0.400
+[17:12:36]     permutation scalp [within]: null mean 0.330 (SD 0.041), p = 0.0050  [10 s]
+[17:12:45]     permutation scalp [global]: null mean 0.334 (SD 0.037), p = 0.0050  [9 s]
+[17:12:56]     permutation seeg [within]: null mean 0.315 (SD 0.043), p = 0.0050  [11 s]
+[17:13:06]     permutation seeg [global]: null mean 0.330 (SD 0.044), p = 0.0050  [10 s]
+[17:13:17]     permutation combined [within]: null mean 0.319 (SD 0.042), p = 0.0050  [11 s]
+[17:13:28]     permutation combined [global]: null mean 0.332 (SD 0.044), p = 0.0050  [11 s]
+[17:13:29]   4_vs_8 (correct only): n=120 {4: 66, 8: 54} -> scalp 0.697, SEEG 0.774, combined 0.762
+[17:13:29]   all valid trials (incl. incorrect): n=186 {4: 66, 6: 62, 8: 58} -> scalp 0.433, SEEG 0.482, combined 0.510
+[17:13:29]   excluding post-error trials (correct only): n=167 {4: 56, 6: 57, 8: 54} -> scalp 0.483, SEEG 0.482, combined 0.512
+[17:13:29] Step 5: translator alpha per fold [316.22776601683796, 316.22776601683796, 316.22776601683796, 316.22776601683796]; median held-out r 280 targets: 0.155 (shuffled-pair baseline 0.019)
+[17:13:29]     delta    : median r 0.117 vs shuffled 0.020; frac targets above baseline 0.73
+[17:13:29]     theta    : median r 0.189 vs shuffled -0.006; frac targets above baseline 0.89
+[17:13:29]     alpha    : median r 0.201 vs shuffled 0.028; frac targets above baseline 0.88
+[17:13:29]     beta     : median r 0.164 vs shuffled 0.035; frac targets above baseline 0.73
+[17:13:29]     lowgamma : median r 0.112 vs shuffled 0.025; frac targets above baseline 0.75
+[17:13:29]   Eval B: classifier trained on real SEEG, tested on translated SEEG: balanced acc 0.439 (scalp 0.446, real SEEG 0.507)
+[17:13:29] Red flags: none
+[17:13:29] Timings (s): {"load+features": 28.7, "timing_check": 0.7, "model1_main": 2.0, "permutations": 62.3, "model1_secondary": 0.6, "model2": 0.3, "total": 94.4}
+[17:13:29] sub-07 finished in 94 s
+[17:13:29] ===== sub-08 =====
+[17:13:29] Step 0/3: loading EDFs, cutting trials, preprocessing, caching
+[17:13:38]   sub-08 ses-01: 50 paired trials, scalp 17 ch @ 200 Hz, SEEG 62 contacts -> 53 bipolar @ 2000 Hz (ECoG excluded 0), 9.0 s
+[17:13:45]   sub-08 ses-02: 50 paired trials, scalp 17 ch @ 200 Hz, SEEG 62 contacts -> 53 bipolar @ 2000 Hz (ECoG excluded 0), 7.4 s
+[17:13:53]   sub-08 ses-03: 50 paired trials, scalp 17 ch @ 200 Hz, SEEG 62 contacts -> 53 bipolar @ 2000 Hz (ECoG excluded 0), 7.7 s
+[17:14:01]   sub-08 ses-04: 50 paired trials, scalp 17 ch @ 200 Hz, SEEG 62 contacts -> 53 bipolar @ 2000 Hz (ECoG excluded 0), 7.3 s
+[17:14:02]   scalp ref: ['linked ears (A1+A2)/2, A1/A2 dropped']; scalp channels 17: F3 F4 C3 C4 P3 P4 O1 O2 F7 F8 T3 T4 T5 T6 Fz Cz Pz
+[17:14:02]   SEEG: 62 SEEG contacts -> 53 bipolar; ECoG excluded [0]; unpaired contacts ['mAHL1']; dropped by session intersection {'scalp': [], 'seeg': []}
+[17:14:02] Step 1: valid (all): 166 trials, class counts {4: 61, 6: 46, 8: 59}
+[17:14:02] Step 1: main (correct only): 147 trials, class counts {4: 60, 6: 45, 8: 42}
+[17:14:02]   drop log: {'all_paired': 200, 'artifact_flagged': 34, 'setsize0': 0, 'setsize0_also_artifact_flagged': 0, 'dropped_total': 34, 'valid': 166, 'dropped_incorrect_from_valid': 19, 'main_correct_only': 147}
+[17:14:03] Step 2: timing check verdict PASS: scalp {"encoding onset (1 s)": {"p": 0.000999000999000999, "peak_latency_s": 1.1, "peak_uV": -3.8605728149414062}, "encoding offset (3 s)": {"p": 0.000999000999000999, "peak_latency_s": 3.11, "peak_uV": -4.9255547523498535}, "probe onset (6 s)": {"p": 0.000999000999000999, "peak_latency_s": 6.345, "peak_uV": -5.585451602935791}}
+[17:14:03]         SEEG (36 ch): {"encoding onset (1 s)": {"p": 0.000999000999000999, "peak_latency_s": 1.25}, "encoding offset (3 s)": {"p": 0.16683316683316685, "peak_latency_s": 3.22}, "probe onset (6 s)": {"p": 0.000999000999000999, "peak_latency_s": 6.305}}
+[17:14:03] Step 4: CV LOSO; folds (train/test/overlap): [(118, 29, 0), (107, 40, 0), (109, 38, 0), (107, 40, 0)]
+[17:14:03]   scalp    : balanced acc 0.417 (85 features), C per fold [0.01, 0.1, 10.0, 10.0]
+[17:14:03]   seeg     : balanced acc 0.443 (265 features), C per fold [0.001, 0.001, 0.001, 0.001]
+[17:14:04]   combined : balanced acc 0.425 (350 features), C per fold [0.001, 0.001, 0.01, 0.001]
+[17:14:04]   seeg_matched (17 of 53 bipolar ch, 20 draws): mean 0.401 ± 0.028
+[17:14:05]   SEEG high-gamma 70-150 Hz only (secondary): 0.361
+[17:14:14]     permutation scalp [within]: null mean 0.343 (SD 0.046), p = 0.0597  [9 s]
+[17:14:23]     permutation scalp [global]: null mean 0.327 (SD 0.047), p = 0.0348  [9 s]
+[17:14:32]     permutation seeg [within]: null mean 0.349 (SD 0.043), p = 0.0299  [9 s]
+[17:14:41]     permutation seeg [global]: null mean 0.327 (SD 0.042), p = 0.0050  [9 s]
+[17:14:51]     permutation combined [within]: null mean 0.345 (SD 0.043), p = 0.0249  [10 s]
+[17:15:01]     permutation combined [global]: null mean 0.327 (SD 0.047), p = 0.0299  [10 s]
+[17:15:01]   4_vs_8 (correct only): n=102 {4: 60, 8: 42} -> scalp 0.537, SEEG 0.600, combined 0.642
+[17:15:01]   all valid trials (incl. incorrect): n=166 {4: 61, 6: 46, 8: 59} -> scalp 0.392, SEEG 0.380, combined 0.418
+[17:15:01]   excluding post-error trials (correct only): n=130 {4: 43, 6: 45, 8: 42} -> scalp 0.406, SEEG 0.314, combined 0.384
+[17:15:02] Step 5: translator alpha per fold [316.22776601683796, 316.22776601683796, 316.22776601683796, 316.22776601683796]; median held-out r 265 targets: 0.069 (shuffled-pair baseline -0.006)
+[17:15:02]     delta    : median r 0.037 vs shuffled -0.023; frac targets above baseline 0.74
+[17:15:02]     theta    : median r 0.056 vs shuffled -0.027; frac targets above baseline 0.70
+[17:15:02]     alpha    : median r 0.130 vs shuffled 0.009; frac targets above baseline 0.77
+[17:15:02]     beta     : median r 0.074 vs shuffled 0.016; frac targets above baseline 0.58
+[17:15:02]     lowgamma : median r 0.073 vs shuffled 0.005; frac targets above baseline 0.74
+[17:15:02]   Eval B: classifier trained on real SEEG, tested on translated SEEG: balanced acc 0.404 (scalp 0.417, real SEEG 0.443)
+[17:15:02] Red flags: ['[post-error] seeg: post-error-excluded rerun 0.314 vs main 0.443 (>10 points)']
+[17:15:02] Timings (s): {"load+features": 32.9, "timing_check": 0.6, "model1_main": 1.8, "permutations": 56.4, "model1_secondary": 0.4, "model2": 0.4, "total": 92.6}
+[17:15:02] sub-08 finished in 93 s
+[17:15:02] ===== sub-09 =====
+[17:15:02] Step 0/3: loading EDFs, cutting trials, preprocessing, caching
+[17:15:08]   sub-09 ses-01: 48 paired trials, scalp 6 ch @ 200 Hz, SEEG 64 contacts -> 56 bipolar @ 2000 Hz (ECoG excluded 0), 6.4 s
+[17:15:14]   sub-09 ses-02: 49 paired trials, scalp 6 ch @ 200 Hz, SEEG 64 contacts -> 56 bipolar @ 2000 Hz (ECoG excluded 0), 6.0 s
+[17:15:15]   scalp ref: ['linked ears (A1+A2)/2, A1/A2 dropped']; scalp channels 6: F3 F4 C3 C4 O1 O2
+[17:15:15]   SEEG: 64 SEEG contacts -> 56 bipolar; ECoG excluded [0]; unpaired contacts []; dropped by session intersection {'scalp': [], 'seeg': []}
+[17:15:15] Step 1: valid (all): 88 trials, class counts {4: 27, 6: 29, 8: 32}
+[17:15:15] Step 1: main (correct only): 82 trials, class counts {4: 27, 6: 28, 8: 27}
+[17:15:15]   drop log: {'all_paired': 97, 'artifact_flagged': 9, 'setsize0': 0, 'setsize0_also_artifact_flagged': 0, 'dropped_total': 9, 'valid': 88, 'dropped_incorrect_from_valid': 6, 'main_correct_only': 82}
+[17:15:15] Step 2: timing check verdict PASS: scalp {"encoding onset (1 s)": {"p": 0.000999000999000999, "peak_latency_s": 1.095, "peak_uV": -3.864168405532837}, "encoding offset (3 s)": {"p": 0.000999000999000999, "peak_latency_s": 3.335, "peak_uV": 6.547464370727539}, "probe onset (6 s)": {"p": 0.000999000999000999, "peak_latency_s": 6.395, "peak_uV": 8.150272369384766}}
+[17:15:15]         SEEG (27 ch): {"encoding onset (1 s)": {"p": 0.000999000999000999, "peak_latency_s": 1.4}, "encoding offset (3 s)": {"p": 0.01098901098901099, "peak_latency_s": 3.245}, "probe onset (6 s)": {"p": 0.000999000999000999, "peak_latency_s": 6.42}}
+[17:15:15] Step 4: CV StratifiedKFold(5); folds (train/test/overlap): [(65, 17, 0), (65, 17, 0), (66, 16, 0), (66, 16, 0), (66, 16, 0)]
+[17:15:16]   scalp    : balanced acc 0.366 (30 features), C per fold [0.001, 0.001, 1.0, 10.0, 1.0]
+[17:15:16]   seeg     : balanced acc 0.283 (280 features), C per fold [0.01, 0.001, 0.01, 0.001, 0.001]
+[17:15:17]   combined : balanced acc 0.295 (310 features), C per fold [10.0, 0.001, 0.1, 0.1, 1.0]
+[17:15:18]   seeg_matched (6 of 56 bipolar ch, 20 draws): mean 0.299 ± 0.060
+[17:15:18]   SEEG high-gamma 70-150 Hz only (secondary): 0.318
+[17:15:34]     permutation scalp [within]: null mean 0.322 (SD 0.063), p = 0.2587  [16 s]
+[17:15:49]     permutation scalp [global]: null mean 0.330 (SD 0.056), p = 0.2239  [15 s]
+[17:16:06]     permutation seeg [within]: null mean 0.321 (SD 0.059), p = 0.6866  [16 s]
+[17:16:22]     permutation seeg [global]: null mean 0.331 (SD 0.068), p = 0.7264  [17 s]
+[17:16:39]     permutation combined [within]: null mean 0.324 (SD 0.062), p = 0.6667  [17 s]
+[17:16:56]     permutation combined [global]: null mean 0.336 (SD 0.068), p = 0.7065  [17 s]
+[17:16:57]   4_vs_8 (correct only): n=54 {4: 27, 8: 27} -> scalp 0.500, SEEG 0.500, combined 0.593
+[17:16:57]   all valid trials (incl. incorrect): n=88 {4: 27, 6: 29, 8: 32} -> scalp 0.324, SEEG 0.365, combined 0.337
+[17:16:57]   excluding post-error trials (correct only): n=75 {4: 21, 6: 28, 8: 26} -> scalp 0.231, SEEG 0.404, combined 0.324
+[17:16:57] Step 5: translator alpha per fold [316.22776601683796, 316.22776601683796, 316.22776601683796, 316.22776601683796, 316.22776601683796]; median held-out r 280 targets: 0.177 (shuffled-pair baseline -0.003)
+[17:16:57]     delta    : median r 0.190 vs shuffled -0.000; frac targets above baseline 0.75
+[17:16:57]     theta    : median r 0.309 vs shuffled -0.010; frac targets above baseline 1.00
+[17:16:57]     alpha    : median r 0.169 vs shuffled -0.000; frac targets above baseline 0.86
+[17:16:57]     beta     : median r 0.108 vs shuffled -0.006; frac targets above baseline 0.75
+[17:16:57]     lowgamma : median r 0.040 vs shuffled -0.002; frac targets above baseline 0.59
+[17:16:57]   Eval B: classifier trained on real SEEG, tested on translated SEEG: balanced acc 0.401 (scalp 0.366, real SEEG 0.283)
+[17:16:57] Red flags: ['[post-error] scalp: post-error-excluded rerun 0.231 vs main 0.366 (>10 points)', '[post-error] seeg: post-error-excluded rerun 0.404 vs main 0.283 (>10 points)']
+[17:16:57] Timings (s): {"load+features": 13.0, "timing_check": 0.4, "model1_main": 3.4, "permutations": 97.6, "model1_secondary": 0.8, "model2": 0.2, "total": 115.3}
+[17:16:57] sub-09 finished in 115 s
+[17:16:57] ===== sub-10 =====
+[17:16:57] Step 0/3: loading EDFs, cutting trials, preprocessing, caching
+[17:16:59]   sub-10 ses-01: 34 paired trials, scalp 21 ch @ 2000 Hz, SEEG 16 contacts -> 14 bipolar @ 2000 Hz (ECoG excluded 64), 2.2 s
+[17:17:02]   sub-10 ses-02: 43 paired trials, scalp 21 ch @ 2000 Hz, SEEG 16 contacts -> 14 bipolar @ 2000 Hz (ECoG excluded 64), 2.6 s
+[17:17:02]   scalp ref: ['linked ears (A1+A2)/2, A1/A2 dropped']; scalp channels 21: C3 C4 Cz F3 F4 F7 F8 Fp1 Fp2 Fz O1 O2 P3 P4 Pz T1 T2 T3 T4 T5 T6
+[17:17:02]   SEEG: 16 SEEG contacts -> 14 bipolar; ECoG excluded [64]; unpaired contacts []; dropped by session intersection {'scalp': [], 'seeg': []}
+[17:17:02] Step 1: valid (all): 77 trials, class counts {4: 24, 6: 28, 8: 25}
+[17:17:02] Step 1: main (correct only): 66 trials, class counts {4: 23, 6: 24, 8: 19}
+[17:17:02]   drop log: {'all_paired': 77, 'artifact_flagged': 0, 'setsize0': 0, 'setsize0_also_artifact_flagged': 0, 'dropped_total': 0, 'valid': 77, 'dropped_incorrect_from_valid': 11, 'main_correct_only': 66}
+[17:17:02] Step 2: timing check verdict FAIL: scalp {"encoding onset (1 s)": {"p": 0.3436563436563437, "peak_latency_s": 1.11, "peak_uV": 9.879011154174805}, "encoding offset (3 s)": {"p": 0.6153846153846154, "peak_latency_s": 3.175, "peak_uV": 8.027580261230469}, "probe onset (6 s)": {"p": 0.004995004995004995, "peak_latency_s": 6.235, "peak_uV": 16.706790924072266}}
+[17:17:02]         SEEG (4 ch): {"encoding onset (1 s)": {"p": 0.16383616383616384, "peak_latency_s": 1.32}, "encoding offset (3 s)": {"p": 0.8511488511488512, "peak_latency_s": 3.405}, "probe onset (6 s)": {"p": 0.008991008991008992, "peak_latency_s": 6.36}}
+[17:17:02] sub-10 finished in 5 s
+[17:17:02] ===== sub-11 =====
+[17:17:02] Step 0/3: loading EDFs, cutting trials, preprocessing, caching
+[17:17:16]   sub-11 ses-01: 50 paired trials, scalp 19 ch @ 4000 Hz, SEEG 24 contacts -> 21 bipolar @ 4000 Hz (ECoG excluded 12), 14.1 s
+[17:17:29]   sub-11 ses-02: 50 paired trials, scalp 19 ch @ 4000 Hz, SEEG 24 contacts -> 21 bipolar @ 4000 Hz (ECoG excluded 12), 13.1 s
+[17:17:43]   sub-11 ses-03: 50 paired trials, scalp 19 ch @ 4000 Hz, SEEG 24 contacts -> 21 bipolar @ 4000 Hz (ECoG excluded 12), 13.3 s
+[17:17:56]   sub-11 ses-04: 50 paired trials, scalp 19 ch @ 4000 Hz, SEEG 24 contacts -> 21 bipolar @ 4000 Hz (ECoG excluded 12), 13.1 s
+[17:18:09]   sub-11 ses-05: 50 paired trials, scalp 19 ch @ 4000 Hz, SEEG 24 contacts -> 21 bipolar @ 4000 Hz (ECoG excluded 12), 13.5 s
+[17:18:23]   sub-11 ses-06: 50 paired trials, scalp 19 ch @ 4000 Hz, SEEG 24 contacts -> 21 bipolar @ 4000 Hz (ECoG excluded 12), 13.2 s
+[17:18:24]   scalp ref: ['linked ears (A1+A2)/2, A1/A2 dropped']; scalp channels 19: C3 C4 Cz F3 F4 F7 F8 Fp1 Fp2 Fz O1 O2 P3 P4 Pz T3 T4 T5 T6
+[17:18:24]   SEEG: 24 SEEG contacts -> 21 bipolar; ECoG excluded [12]; unpaired contacts []; dropped by session intersection {'scalp': [], 'seeg': []}
+[17:18:24] Step 1: valid (all): 300 trials, class counts {4: 117, 6: 80, 8: 103}
+[17:18:24] Step 1: main (correct only): 259 trials, class counts {4: 112, 6: 65, 8: 82}
+[17:18:24]   drop log: {'all_paired': 300, 'artifact_flagged': 0, 'setsize0': 0, 'setsize0_also_artifact_flagged': 0, 'dropped_total': 0, 'valid': 300, 'dropped_incorrect_from_valid': 41, 'main_correct_only': 259}
+[17:18:24] Step 2: timing check verdict PASS: scalp {"encoding onset (1 s)": {"p": 0.000999000999000999, "peak_latency_s": 1.125, "peak_uV": -4.201772689819336}, "encoding offset (3 s)": {"p": 0.000999000999000999, "peak_latency_s": 3.135, "peak_uV": 4.160079479217529}, "probe onset (6 s)": {"p": 0.000999000999000999, "peak_latency_s": 6.14, "peak_uV": -3.769545078277588}}
+[17:18:24]         SEEG (13 ch): {"encoding onset (1 s)": {"p": 0.00999000999000999, "peak_latency_s": 1.18}, "encoding offset (3 s)": {"p": 0.001998001998001998, "peak_latency_s": 3.165}, "probe onset (6 s)": {"p": 0.000999000999000999, "peak_latency_s": 6.21}}
+[17:18:24] Step 4: CV LOSO; folds (train/test/overlap): [(223, 36, 0), (216, 43, 0), (214, 45, 0), (215, 44, 0), (214, 45, 0), (213, 46, 0)]
+[17:18:26]   scalp    : balanced acc 0.364 (95 features), C per fold [0.1, 1.0, 0.01, 10.0, 0.001, 0.1]
+[17:18:27]   seeg     : balanced acc 0.502 (105 features), C per fold [0.1, 0.01, 0.01, 0.01, 0.1, 0.001]
+[17:18:28]   combined : balanced acc 0.541 (200 features), C per fold [0.1, 0.1, 0.01, 0.01, 0.01, 0.1]
+[17:18:31]   seeg_matched (19 of 21 bipolar ch, 20 draws): mean 0.527 ± 0.017
+[17:18:31]   SEEG high-gamma 70-150 Hz only (secondary): 0.402
+[17:19:13]     permutation scalp [within]: null mean 0.328 (SD 0.034), p = 0.1493  [42 s]
+[17:19:55]     permutation scalp [global]: null mean 0.330 (SD 0.033), p = 0.1692  [42 s]
+[17:20:28]     permutation seeg [within]: null mean 0.319 (SD 0.032), p = 0.0050  [34 s]
+[17:21:02]     permutation seeg [global]: null mean 0.339 (SD 0.035), p = 0.0050  [34 s]
+[17:21:39]     permutation combined [within]: null mean 0.327 (SD 0.034), p = 0.0050  [36 s]
+[17:22:15]     permutation combined [global]: null mean 0.334 (SD 0.032), p = 0.0050  [36 s]
+[17:22:17]   4_vs_8 (correct only): n=194 {4: 112, 8: 82} -> scalp 0.547, SEEG 0.833, combined 0.807
+[17:22:17]   all valid trials (incl. incorrect): n=300 {4: 117, 6: 80, 8: 103} -> scalp 0.412, SEEG 0.501, combined 0.515
+[17:22:17]   excluding post-error trials (correct only): n=219 {4: 72, 6: 65, 8: 82} -> scalp 0.366, SEEG 0.532, combined 0.511
+[17:22:17] Step 5: translator alpha per fold [316.22776601683796, 316.22776601683796, 316.22776601683796, 100.0, 100.0, 100.0]; median held-out r 105 targets: 0.269 (shuffled-pair baseline 0.103)
+[17:22:17]     delta    : median r 0.302 vs shuffled 0.116; frac targets above baseline 1.00
+[17:22:17]     theta    : median r 0.289 vs shuffled 0.100; frac targets above baseline 1.00
+[17:22:17]     alpha    : median r 0.354 vs shuffled 0.140; frac targets above baseline 1.00
+[17:22:17]     beta     : median r 0.246 vs shuffled 0.102; frac targets above baseline 0.95
+[17:22:17]     lowgamma : median r 0.116 vs shuffled 0.045; frac targets above baseline 0.95
+[17:22:17]   Eval B: classifier trained on real SEEG, tested on translated SEEG: balanced acc 0.332 (scalp 0.364, real SEEG 0.502)
+[17:22:17] Red flags: none
+[17:22:17] Timings (s): {"load+features": 81.4, "timing_check": 0.8, "model1_main": 6.8, "permutations": 223.8, "model1_secondary": 1.8, "model2": 0.6, "total": 315.3}
+[17:22:17] sub-11 finished in 315 s
+[17:22:17] ===== sub-12 =====
+[17:22:17] Step 0/3: loading EDFs, cutting trials, preprocessing, caching
+[17:22:39]   sub-12 ses-01: 50 paired trials, scalp 18 ch @ 4000 Hz, SEEG 40 contacts -> 35 bipolar @ 4000 Hz (ECoG excluded 6), 21.8 s
+[17:22:59]   sub-12 ses-02: 50 paired trials, scalp 18 ch @ 4000 Hz, SEEG 40 contacts -> 35 bipolar @ 4000 Hz (ECoG excluded 6), 19.6 s
+[17:23:18]   sub-12 ses-03: 50 paired trials, scalp 18 ch @ 4000 Hz, SEEG 40 contacts -> 35 bipolar @ 4000 Hz (ECoG excluded 6), 18.9 s
+[17:23:36]   sub-12 ses-04: 50 paired trials, scalp 18 ch @ 4000 Hz, SEEG 40 contacts -> 35 bipolar @ 4000 Hz (ECoG excluded 6), 18.6 s
+[17:23:36] sub-12 STOPPED: ASSERTION FAILED: sub-12 ses-05: paired trials differ in Match at nTrial [6]
+[17:23:36] sub-12 finished in 79 s
+[17:23:36] ===== sub-13 =====
+[17:23:36] Step 0/3: loading EDFs, cutting trials, preprocessing, caching
+[17:24:04]   sub-13 ses-01: 50 paired trials, scalp 18 ch @ 4096 Hz, SEEG 56 contacts -> 49 bipolar @ 4096 Hz (ECoG excluded 12), 28.0 s
+[17:24:29]   sub-13 ses-02: 50 paired trials, scalp 18 ch @ 4096 Hz, SEEG 56 contacts -> 49 bipolar @ 4096 Hz (ECoG excluded 12), 25.0 s
+[17:24:55]   sub-13 ses-03: 50 paired trials, scalp 18 ch @ 4096 Hz, SEEG 56 contacts -> 49 bipolar @ 4096 Hz (ECoG excluded 12), 25.8 s
+[17:25:20]   sub-13 ses-04: 50 paired trials, scalp 18 ch @ 4096 Hz, SEEG 56 contacts -> 49 bipolar @ 4096 Hz (ECoG excluded 12), 24.8 s
+[17:25:46]   sub-13 ses-05: 50 paired trials, scalp 18 ch @ 4096 Hz, SEEG 56 contacts -> 49 bipolar @ 4096 Hz (ECoG excluded 12), 26.0 s
+[17:26:11]   sub-13 ses-06: 50 paired trials, scalp 18 ch @ 4096 Hz, SEEG 56 contacts -> 49 bipolar @ 4096 Hz (ECoG excluded 12), 25.1 s
+[17:26:14]   scalp ref: ['linked ears (A1+A2)/2, A1/A2 dropped']; scalp channels 18: C3 C4 Cz F3 F4 F7 F8 Fp1 Fp2 Fz O1 O2 P3 P4 Pz T3 T5 T6
+[17:26:14]   SEEG: 56 SEEG contacts -> 49 bipolar; ECoG excluded [12]; unpaired contacts []; dropped by session intersection {'scalp': [], 'seeg': []}
+[17:26:14] Step 1: valid (all): 295 trials, class counts {4: 100, 6: 99, 8: 96}
+[17:26:14] Step 1: main (correct only): 288 trials, class counts {4: 98, 6: 99, 8: 91}
+[17:26:14]   drop log: {'all_paired': 300, 'artifact_flagged': 5, 'setsize0': 0, 'setsize0_also_artifact_flagged': 0, 'dropped_total': 5, 'valid': 295, 'dropped_incorrect_from_valid': 7, 'main_correct_only': 288}
+[17:26:16] Step 2: timing check verdict FAIL: scalp {"encoding onset (1 s)": {"p": 0.000999000999000999, "peak_latency_s": 1.05, "peak_uV": 3.2005059719085693}, "encoding offset (3 s)": {"p": 0.023976023976023976, "peak_latency_s": 3.195, "peak_uV": -2.0517125129699707}, "probe onset (6 s)": {"p": 0.028971028971028972, "peak_latency_s": 6.16, "peak_uV": 1.9549535512924194}}
+[17:26:16]         SEEG (34 ch): {"encoding onset (1 s)": {"p": 0.000999000999000999, "peak_latency_s": 1.11}, "encoding offset (3 s)": {"p": 0.003996003996003996, "peak_latency_s": 3.285}, "probe onset (6 s)": {"p": 0.000999000999000999, "peak_latency_s": 6.215}}
+[17:26:16] sub-13 finished in 159 s
+[17:26:16] ===== sub-14 =====
+[17:26:16] Step 0/3: loading EDFs, cutting trials, preprocessing, caching
+[17:26:44]   sub-14 ses-01: 50 paired trials, scalp 19 ch @ 4000 Hz, SEEG 64 contacts -> 56 bipolar @ 4000 Hz (ECoG excluded 0), 28.7 s
+[17:26:44] sub-14 STOPPED: ASSERTION FAILED: sub-14 ses-02: paired trials differ in Match at nTrial [5, 12]
+[17:26:44] sub-14 finished in 29 s
+[17:26:44] ===== sub-15 =====
+[17:26:44] Step 0/3: loading EDFs, cutting trials, preprocessing, caching
+[17:27:10]   sub-15 ses-01: 50 paired trials, scalp 21 ch @ 4096 Hz, SEEG 64 contacts -> 56 bipolar @ 4096 Hz (ECoG excluded 0), 26.1 s
+[17:27:38]   sub-15 ses-02: 50 paired trials, scalp 21 ch @ 4096 Hz, SEEG 64 contacts -> 56 bipolar @ 4096 Hz (ECoG excluded 0), 27.5 s
+[17:28:06]   sub-15 ses-03: 50 paired trials, scalp 21 ch @ 4096 Hz, SEEG 64 contacts -> 56 bipolar @ 4096 Hz (ECoG excluded 0), 28.3 s
+[17:28:35]   sub-15 ses-04: 50 paired trials, scalp 21 ch @ 4096 Hz, SEEG 64 contacts -> 56 bipolar @ 4096 Hz (ECoG excluded 0), 28.9 s
+[17:28:36]   scalp ref: ['linked ears (A1+A2)/2, A1/A2 dropped']; scalp channels 21: C3 C4 Cz F3 F4 F7 F8 Fp1 Fp2 Fz O1 O2 P3 P4 Pz T1 T2 T3 T4 T5 T6
+[17:28:36]   SEEG: 64 SEEG contacts -> 56 bipolar; ECoG excluded [0]; unpaired contacts []; dropped by session intersection {'scalp': [], 'seeg': []}
+[17:28:36] Step 1: valid (all): 200 trials, class counts {4: 85, 6: 60, 8: 55}
+[17:28:36] Step 1: main (correct only): 179 trials, class counts {4: 83, 6: 53, 8: 43}
+[17:28:36]   drop log: {'all_paired': 200, 'artifact_flagged': 0, 'setsize0': 0, 'setsize0_also_artifact_flagged': 0, 'dropped_total': 0, 'valid': 200, 'dropped_incorrect_from_valid': 21, 'main_correct_only': 179}
+[17:28:37] Step 2: timing check verdict PASS: scalp {"encoding onset (1 s)": {"p": 0.000999000999000999, "peak_latency_s": 1.05, "peak_uV": 4.064623832702637}, "encoding offset (3 s)": {"p": 0.000999000999000999, "peak_latency_s": 3.21, "peak_uV": 2.714121103286743}, "probe onset (6 s)": {"p": 0.004995004995004995, "peak_latency_s": 6.205, "peak_uV": -2.675117254257202}}
+[17:28:37]         SEEG (26 ch): {"encoding onset (1 s)": {"p": 0.014985014985014986, "peak_latency_s": 1.265}, "encoding offset (3 s)": {"p": 0.003996003996003996, "peak_latency_s": 3.33}, "probe onset (6 s)": {"p": 0.015984015984015984, "peak_latency_s": 6.36}}
+[17:28:37] Step 4: CV LOSO; folds (train/test/overlap): [(136, 43, 0), (131, 48, 0), (134, 45, 0), (136, 43, 0)]
+[17:28:37]   scalp    : balanced acc 0.373 (105 features), C per fold [0.001, 10.0, 10.0, 0.01]
+[17:28:38]   seeg     : balanced acc 0.411 (280 features), C per fold [0.1, 1.0, 10.0, 0.01]
+[17:28:38]   combined : balanced acc 0.418 (385 features), C per fold [10.0, 1.0, 1.0, 0.1]
+[17:28:41]   seeg_matched (21 of 56 bipolar ch, 20 draws): mean 0.404 ± 0.030
+[17:28:41]   SEEG high-gamma 70-150 Hz only (secondary): 0.287
+[17:28:55]     permutation scalp [within]: null mean 0.310 (SD 0.041), p = 0.0796  [14 s]
+[17:29:09]     permutation scalp [global]: null mean 0.332 (SD 0.039), p = 0.1443  [14 s]
+[17:29:21]     permutation seeg [within]: null mean 0.328 (SD 0.041), p = 0.0448  [12 s]
+[17:29:33]     permutation seeg [global]: null mean 0.332 (SD 0.043), p = 0.0348  [12 s]
+[17:29:48]     permutation combined [within]: null mean 0.322 (SD 0.041), p = 0.0100  [15 s]
+[17:30:03]     permutation combined [global]: null mean 0.331 (SD 0.044), p = 0.0199  [15 s]
+[17:30:03]   4_vs_8 (correct only): n=126 {4: 83, 8: 43} -> scalp 0.627, SEEG 0.604, combined 0.629
+[17:30:03]   all valid trials (incl. incorrect): n=200 {4: 85, 6: 60, 8: 55} -> scalp 0.314, SEEG 0.453, combined 0.446
+[17:30:03]   excluding post-error trials (correct only): n=158 {4: 62, 6: 53, 8: 43} -> scalp 0.354, SEEG 0.462, combined 0.409
+[17:30:04] Step 5: translator alpha per fold [316.22776601683796, 316.22776601683796, 100.0, 316.22776601683796]; median held-out r 280 targets: 0.213 (shuffled-pair baseline 0.088)
+[17:30:04]     delta    : median r 0.164 vs shuffled 0.060; frac targets above baseline 0.84
+[17:30:04]     theta    : median r 0.272 vs shuffled 0.092; frac targets above baseline 0.98
+[17:30:04]     alpha    : median r 0.195 vs shuffled 0.087; frac targets above baseline 0.91
+[17:30:04]     beta     : median r 0.217 vs shuffled 0.128; frac targets above baseline 0.93
+[17:30:04]     lowgamma : median r 0.223 vs shuffled 0.071; frac targets above baseline 0.84
+[17:30:04]   Eval B: classifier trained on real SEEG, tested on translated SEEG: balanced acc 0.365 (scalp 0.373, real SEEG 0.411)
+[17:30:04] Red flags: none
+[17:30:04] Timings (s): {"load+features": 112.0, "timing_check": 0.6, "model1_main": 3.8, "permutations": 81.9, "model1_secondary": 0.6, "model2": 0.5, "total": 199.5}
+[17:30:04] sub-15 finished in 200 s
+[17:30:04] all subjects finished in 33.2 min
+[17:30:04] Step 6: wrote per_subject.csv (15 rows), group_summary.csv, fig_accuracy_per_subject.png, fig_seeg_vs_scalp.png, fig_translator_r_by_band.png, REPORT.md
+[17:30:05] Audit: 9 failed, 4 suspicious -> results/AUDIT.md

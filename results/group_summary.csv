@@ -1,0 +1,250 @@
+key,value,description
+n_subjects_requested,15,subjects in this run
+n_subjects_trained,14,subjects with Model 1/2 results
+subjects_not_trained,sub-10 (timing gate failed),excluded subjects
+subjects_2_sessions,"sub-04, sub-09",StratifiedKFold(5) over trials instead of leave-one-session-out
+subjects_matched_all_seeg,none,"SEEG had <= scalp channels, so 'matched' = all SEEG channels"
+timing_pass,12/15,subjects passing the pre-specified scalp timing gate
+timing_pass_relaxed,2/15,subjects passing only the relaxed timing gate
+timing_relaxed_subjects,"sub-04, sub-13",subjects passing only the relaxed timing gate
+timing_fail_subjects,sub-10,subjects failing / missing the timing gate
+seeg_timing_any_sig,13/14,trained subjects whose SEEG timing check is significant (p<0.05) at >=1 event
+mean_scalp,0.436,"mean balanced accuracy, scalp"
+sd_scalp,0.059,"SD across subjects, scalp"
+mean_seeg,0.464,"mean balanced accuracy, seeg"
+sd_seeg,0.095,"SD across subjects, seeg"
+mean_seeg_matched,0.439,"mean balanced accuracy, seeg_matched"
+sd_seeg_matched,0.073,"SD across subjects, seeg_matched"
+mean_combined,0.474,"mean balanced accuracy, combined"
+sd_combined,0.084,"SD across subjects, combined"
+mean_translated,0.403,"mean balanced accuracy, translated"
+sd_translated,0.044,"SD across subjects, translated"
+n_above_chance_within_scalp,9/14,"subjects with within permutation p<0.05, scalp"
+mean_null_within_scalp,0.333,"mean within null mean, scalp"
+max_null_dev_within_scalp,0.032,"max |null mean - 1/3|, within, scalp"
+n_above_chance_global_scalp,10/14,"subjects with global permutation p<0.05, scalp"
+mean_null_global_scalp,0.331,"mean global null mean, scalp"
+max_null_dev_global_scalp,0.011,"max |null mean - 1/3|, global, scalp"
+n_above_chance_within_seeg,11/14,"subjects with within permutation p<0.05, seeg"
+mean_null_within_seeg,0.332,"mean within null mean, seeg"
+max_null_dev_within_seeg,0.032,"max |null mean - 1/3|, within, seeg"
+n_above_chance_global_seeg,11/14,"subjects with global permutation p<0.05, seeg"
+mean_null_global_seeg,0.331,"mean global null mean, seeg"
+max_null_dev_global_seeg,0.007,"max |null mean - 1/3|, global, seeg"
+n_above_chance_within_combined,12/14,"subjects with within permutation p<0.05, combined"
+mean_null_within_combined,0.333,"mean within null mean, combined"
+max_null_dev_within_combined,0.028,"max |null mean - 1/3|, within, combined"
+n_above_chance_global_combined,12/14,"subjects with global permutation p<0.05, combined"
+mean_null_global_combined,0.331,"mean global null mean, combined"
+max_null_dev_global_combined,0.010,"max |null mean - 1/3|, global, combined"
+diff_seeg_vs_scalp,0.028,mean (seeg - scalp) balanced accuracy
+higher_seeg_vs_scalp,9/14,subjects where seeg > scalp
+wilcoxon_W_seeg_vs_scalp,30.0,Wilcoxon signed-rank statistic
+wilcoxon_p_seeg_vs_scalp,0.1726,two-sided Wilcoxon signed-rank p
+diff_seeg_matched_vs_scalp,0.003,mean (seeg_matched - scalp) balanced accuracy
+higher_seeg_matched_vs_scalp,7/14,subjects where seeg_matched > scalp
+wilcoxon_W_seeg_matched_vs_scalp,50.0,Wilcoxon signed-rank statistic
+wilcoxon_p_seeg_matched_vs_scalp,0.9032,two-sided Wilcoxon signed-rank p
+diff_combined_vs_scalp,0.038,mean (combined - scalp) balanced accuracy
+higher_combined_vs_scalp,12/14,subjects where combined > scalp
+wilcoxon_W_combined_vs_scalp,17.0,Wilcoxon signed-rank statistic
+wilcoxon_p_combined_vs_scalp,0.0245,two-sided Wilcoxon signed-rank p
+diff_translated_vs_scalp,-0.033,mean (translated - scalp) balanced accuracy
+higher_translated_vs_scalp,2/14,subjects where translated > scalp
+wilcoxon_W_translated_vs_scalp,11.0,Wilcoxon signed-rank statistic
+wilcoxon_p_translated_vs_scalp,0.0092,two-sided Wilcoxon signed-rank p
+n_subjects_strict,12,trained subjects passing the pre-specified timing gate
+strict_mean_scalp,0.425,"pre-specified-gate subset: mean balanced accuracy, scalp"
+strict_sd_scalp,0.056,"pre-specified-gate subset: SD, scalp"
+strict_mean_seeg,0.439,"pre-specified-gate subset: mean balanced accuracy, seeg"
+strict_sd_seeg,0.076,"pre-specified-gate subset: SD, seeg"
+strict_mean_seeg_matched,0.423,"pre-specified-gate subset: mean balanced accuracy, seeg_matched"
+strict_sd_seeg_matched,0.065,"pre-specified-gate subset: SD, seeg_matched"
+strict_mean_combined,0.458,"pre-specified-gate subset: mean balanced accuracy, combined"
+strict_sd_combined,0.080,"pre-specified-gate subset: SD, combined"
+strict_mean_translated,0.398,"pre-specified-gate subset: mean balanced accuracy, translated"
+strict_sd_translated,0.041,"pre-specified-gate subset: SD, translated"
+strict_diff_seeg_vs_scalp,0.014,pre-specified-gate subset: mean (seeg - scalp)
+strict_higher_seeg_vs_scalp,7/12,pre-specified-gate subset: subjects where seeg > scalp
+strict_wilcoxon_W_seeg_vs_scalp,30.0,pre-specified-gate subset: Wilcoxon statistic
+strict_wilcoxon_p_seeg_vs_scalp,0.5186,pre-specified-gate subset: two-sided Wilcoxon p
+strict_diff_seeg_matched_vs_scalp,-0.002,pre-specified-gate subset: mean (seeg_matched - scalp)
+strict_higher_seeg_matched_vs_scalp,5/12,pre-specified-gate subset: subjects where seeg_matched > scalp
+strict_wilcoxon_W_seeg_matched_vs_scalp,30.0,pre-specified-gate subset: Wilcoxon statistic
+strict_wilcoxon_p_seeg_matched_vs_scalp,0.5186,pre-specified-gate subset: two-sided Wilcoxon p
+strict_diff_combined_vs_scalp,0.034,pre-specified-gate subset: mean (combined - scalp)
+strict_higher_combined_vs_scalp,10/12,pre-specified-gate subset: subjects where combined > scalp
+strict_wilcoxon_W_combined_vs_scalp,15.0,pre-specified-gate subset: Wilcoxon statistic
+strict_wilcoxon_p_combined_vs_scalp,0.0640,pre-specified-gate subset: two-sided Wilcoxon p
+strict_diff_translated_vs_scalp,-0.027,pre-specified-gate subset: mean (translated - scalp)
+strict_higher_translated_vs_scalp,2/12,pre-specified-gate subset: subjects where translated > scalp
+strict_wilcoxon_W_translated_vs_scalp,10.0,pre-specified-gate subset: Wilcoxon statistic
+strict_wilcoxon_p_translated_vs_scalp,0.0205,pre-specified-gate subset: two-sided Wilcoxon p
+mean_4v8_scalp,0.624,"mean balanced accuracy, 4v8, scalp"
+mean_4v8_seeg,0.681,"mean balanced accuracy, 4v8, seeg"
+mean_4v8_combined,0.703,"mean balanced accuracy, 4v8, combined"
+mean_allvalid_scalp,0.428,"mean balanced accuracy, allvalid, scalp"
+mean_allvalid_seeg,0.469,"mean balanced accuracy, allvalid, seeg"
+mean_allvalid_combined,0.476,"mean balanced accuracy, allvalid, combined"
+mean_noposterr_scalp,0.419,"mean balanced accuracy, noposterr, scalp"
+mean_noposterr_seeg,0.451,"mean balanced accuracy, noposterr, seeg"
+mean_noposterr_combined,0.459,"mean balanced accuracy, noposterr, combined"
+posterr_diff_scalp,-0.017,"mean (excluding post-error - main), scalp"
+posterr_big_scalp,1/14,"subjects with |change| > 10 points, scalp"
+posterr_diff_seeg,-0.013,"mean (excluding post-error - main), seeg"
+posterr_big_seeg,3/14,"subjects with |change| > 10 points, seeg"
+posterr_diff_combined,-0.015,"mean (excluding post-error - main), combined"
+posterr_big_combined,0/14,"subjects with |change| > 10 points, combined"
+mean_highgamma,0.387,"mean balanced accuracy, SEEG high gamma only"
+mean_translator_r,0.227,mean over subjects of median held-out r
+mean_translator_r_shuffled,0.060,"same, shuffled-pair baseline"
+translator_above_baseline,14/14,subjects with median r > shuffled baseline
+mean_r_delta,0.206,"mean median r, delta"
+mean_rshuf_delta,0.057,"mean median r shuffled, delta"
+above_delta,14/14,"subjects above baseline, delta"
+mean_r_theta,0.290,"mean median r, theta"
+mean_rshuf_theta,0.071,"mean median r shuffled, theta"
+above_theta,14/14,"subjects above baseline, theta"
+mean_r_alpha,0.263,"mean median r, alpha"
+mean_rshuf_alpha,0.067,"mean median r shuffled, alpha"
+above_alpha,14/14,"subjects above baseline, alpha"
+mean_r_beta,0.218,"mean median r, beta"
+mean_rshuf_beta,0.062,"mean median r shuffled, beta"
+above_beta,14/14,"subjects above baseline, beta"
+mean_r_lowgamma,0.154,"mean median r, lowgamma"
+mean_rshuf_lowgamma,0.038,"mean median r shuffled, lowgamma"
+above_lowgamma,14/14,"subjects above baseline, lowgamma"
+pe_n_subjects,14,trained subjects with the matched post-error check
+pe_total_removed,265,"post-error trials removed, summed over subjects"
+pe_n_draws,100,random removals per subject
+pe_shortfall_subjects,sub-11 (2 of 40),random removals partly drawn from another session
+pe_mean_change_scalp,-0.009,"mean change, post-error trials removed (folds fixed), scalp"
+pe_mean_rand_change_scalp,-0.010,"mean change, as many matched random trials removed, scalp"
+pe_mean_excess_scalp,0.000,"mean (post-error change - random change), scalp"
+pe_n_below_scalp,1/14,"subjects whose change is below the random 2.5th percentile, scalp"
+pe_n_sig_scalp,1/14,"subjects with one-sided p < 0.05, scalp"
+pe_pooled_p_scalp,0.5644,"one-sided, sum over subjects vs the summed random removals, scalp"
+pe_mean_change_seeg,-0.010,"mean change, post-error trials removed (folds fixed), seeg"
+pe_mean_rand_change_seeg,-0.001,"mean change, as many matched random trials removed, seeg"
+pe_mean_excess_seeg,-0.008,"mean (post-error change - random change), seeg"
+pe_n_below_seeg,1/14,"subjects whose change is below the random 2.5th percentile, seeg"
+pe_n_sig_seeg,2/14,"subjects with one-sided p < 0.05, seeg"
+pe_pooled_p_seeg,0.0792,"one-sided, sum over subjects vs the summed random removals, seeg"
+pe_mean_change_combined,-0.006,"mean change, post-error trials removed (folds fixed), combined"
+pe_mean_rand_change_combined,-0.001,"mean change, as many matched random trials removed, combined"
+pe_mean_excess_combined,-0.006,"mean (post-error change - random change), combined"
+pe_n_below_combined,3/14,"subjects whose change is below the random 2.5th percentile, combined"
+pe_n_sig_combined,3/14,"subjects with one-sided p < 0.05, combined"
+pe_pooled_p_combined,0.1980,"one-sided, sum over subjects vs the summed random removals, combined"
+pe_cases_below,5/42,subject-model cases below the random 2.5th percentile
+pe_cases_below_list,"sub-01 scalp + SEEG, sub-08 SEEG, sub-08 scalp + SEEG, sub-12 scalp EEG, sub-12 scalp + SEEG",subject-model cases below the random 2.5th percentile
+pe_shift_seeg_vs_scalp,-0.001,mean change of (seeg - scalp) when the post-error trials are removed
+pe_shift_combined_vs_scalp,0.003,mean change of (combined - scalp) when the post-error trials are removed
+pe_cases_below_expected,1.1,number expected below by chance
+rc_hits_pe4_scalp,136/251,"post-error SetSize-4 trials predicted 4, scalp"
+rc_recall_pe4_scalp,0.542,"share of post-error SetSize-4 trials predicted 4, scalp"
+rc_hits_np4_scalp,467/911,"other SetSize-4 trials predicted 4, scalp"
+rc_recall_np4_scalp,0.513,"share of other SetSize-4 trials predicted 4, scalp"
+rc_expected_pe4_scalp,132.8,"post-error SetSize-4 hits expected if post-error status did not matter, scalp"
+rc_p_scalp,0.3329,"exact one-sided test stratified by subject x session, scalp"
+rc_pred4_pe68_scalp,3/14,"post-error SetSize-6/8 trials predicted 4, scalp"
+rc_pred4_np68_scalp,507/1661,"other SetSize-6/8 trials predicted 4, scalp"
+rc_hits_pe4_seeg,153/251,"post-error SetSize-4 trials predicted 4, seeg"
+rc_recall_pe4_seeg,0.610,"share of post-error SetSize-4 trials predicted 4, seeg"
+rc_hits_np4_seeg,488/911,"other SetSize-4 trials predicted 4, seeg"
+rc_recall_np4_seeg,0.536,"share of other SetSize-4 trials predicted 4, seeg"
+rc_expected_pe4_seeg,137.8,"post-error SetSize-4 hits expected if post-error status did not matter, seeg"
+rc_p_seeg,0.0084,"exact one-sided test stratified by subject x session, seeg"
+rc_pred4_pe68_seeg,2/14,"post-error SetSize-6/8 trials predicted 4, seeg"
+rc_pred4_np68_seeg,461/1661,"other SetSize-6/8 trials predicted 4, seeg"
+rc_hits_pe4_combined,165/251,"post-error SetSize-4 trials predicted 4, combined"
+rc_recall_pe4_combined,0.657,"share of post-error SetSize-4 trials predicted 4, combined"
+rc_hits_np4_combined,501/911,"other SetSize-4 trials predicted 4, combined"
+rc_recall_np4_combined,0.550,"share of other SetSize-4 trials predicted 4, combined"
+rc_expected_pe4_combined,147.6,"post-error SetSize-4 hits expected if post-error status did not matter, combined"
+rc_p_combined,0.0028,"exact one-sided test stratified by subject x session, combined"
+rc_pred4_pe68_combined,2/14,"post-error SetSize-6/8 trials predicted 4, combined"
+rc_pred4_np68_combined,430/1661,"other SetSize-6/8 trials predicted 4, combined"
+pe_runtime_min,10.3,total runtime of the post-error check
+xpe_n_subjects,14,trained subjects rerun without post-error trials
+xpe_trials,2572 of 2837,"trials left without post-error trials, of the main set"
+xpe_mean_scalp,0.427,"without post-error trials: mean balanced accuracy, scalp"
+xpe_sd_scalp,0.066,"without post-error trials: SD, scalp"
+xpe_ref_mean_scalp,0.436,"main analysis, same subjects as the rerun: mean balanced accuracy, scalp"
+xpe_ref_sd_scalp,0.059,"main analysis, same subjects as the rerun: SD, scalp"
+xpe_mean_seeg,0.454,"without post-error trials: mean balanced accuracy, seeg"
+xpe_sd_seeg,0.091,"without post-error trials: SD, seeg"
+xpe_ref_mean_seeg,0.464,"main analysis, same subjects as the rerun: mean balanced accuracy, seeg"
+xpe_ref_sd_seeg,0.095,"main analysis, same subjects as the rerun: SD, seeg"
+xpe_mean_seeg_matched,0.434,"without post-error trials: mean balanced accuracy, seeg_matched"
+xpe_sd_seeg_matched,0.072,"without post-error trials: SD, seeg_matched"
+xpe_ref_mean_seeg_matched,0.439,"main analysis, same subjects as the rerun: mean balanced accuracy, seeg_matched"
+xpe_ref_sd_seeg_matched,0.073,"main analysis, same subjects as the rerun: SD, seeg_matched"
+xpe_mean_combined,0.468,"without post-error trials: mean balanced accuracy, combined"
+xpe_sd_combined,0.086,"without post-error trials: SD, combined"
+xpe_ref_mean_combined,0.474,"main analysis, same subjects as the rerun: mean balanced accuracy, combined"
+xpe_ref_sd_combined,0.084,"main analysis, same subjects as the rerun: SD, combined"
+xpe_mean_translated,0.393,"without post-error trials: mean balanced accuracy, translated"
+xpe_sd_translated,0.046,"without post-error trials: SD, translated"
+xpe_ref_mean_translated,0.403,"main analysis, same subjects as the rerun: mean balanced accuracy, translated"
+xpe_ref_sd_translated,0.044,"main analysis, same subjects as the rerun: SD, translated"
+xpe_n_above_chance_within_scalp,8/14,"without post-error trials: subjects with within permutation p<0.05, scalp"
+xpe_ref_n_above_chance_within_scalp,9/14,"main analysis, same subjects as the rerun: subjects with within permutation p<0.05, scalp"
+xpe_mean_null_within_scalp,0.334,"without post-error trials: mean within null mean, scalp"
+xpe_n_above_chance_global_scalp,8/14,"without post-error trials: subjects with global permutation p<0.05, scalp"
+xpe_ref_n_above_chance_global_scalp,10/14,"main analysis, same subjects as the rerun: subjects with global permutation p<0.05, scalp"
+xpe_mean_null_global_scalp,0.332,"without post-error trials: mean global null mean, scalp"
+xpe_lost_scalp,sub-12,"above chance (within-session test) in the main analysis but not without post-error trials, scalp"
+xpe_gained_scalp,none,"above chance (within-session test) only without post-error trials, scalp"
+xpe_n_above_chance_within_seeg,9/14,"without post-error trials: subjects with within permutation p<0.05, seeg"
+xpe_ref_n_above_chance_within_seeg,11/14,"main analysis, same subjects as the rerun: subjects with within permutation p<0.05, seeg"
+xpe_mean_null_within_seeg,0.332,"without post-error trials: mean within null mean, seeg"
+xpe_n_above_chance_global_seeg,10/14,"without post-error trials: subjects with global permutation p<0.05, seeg"
+xpe_ref_n_above_chance_global_seeg,11/14,"main analysis, same subjects as the rerun: subjects with global permutation p<0.05, seeg"
+xpe_mean_null_global_seeg,0.331,"without post-error trials: mean global null mean, seeg"
+xpe_lost_seeg,"sub-08, sub-14","above chance (within-session test) in the main analysis but not without post-error trials, seeg"
+xpe_gained_seeg,none,"above chance (within-session test) only without post-error trials, seeg"
+xpe_n_above_chance_within_combined,10/14,"without post-error trials: subjects with within permutation p<0.05, combined"
+xpe_ref_n_above_chance_within_combined,12/14,"main analysis, same subjects as the rerun: subjects with within permutation p<0.05, combined"
+xpe_mean_null_within_combined,0.332,"without post-error trials: mean within null mean, combined"
+xpe_n_above_chance_global_combined,9/14,"without post-error trials: subjects with global permutation p<0.05, combined"
+xpe_ref_n_above_chance_global_combined,12/14,"main analysis, same subjects as the rerun: subjects with global permutation p<0.05, combined"
+xpe_mean_null_global_combined,0.331,"without post-error trials: mean global null mean, combined"
+xpe_lost_combined,"sub-08, sub-12","above chance (within-session test) in the main analysis but not without post-error trials, combined"
+xpe_gained_combined,none,"above chance (within-session test) only without post-error trials, combined"
+xpe_ref_diff_seeg_vs_scalp,0.028,"main analysis, same subjects as the rerun: mean (seeg - scalp)"
+xpe_ref_higher_seeg_vs_scalp,9/14,"main analysis, same subjects as the rerun: subjects where seeg > scalp"
+xpe_ref_wilcoxon_p_seeg_vs_scalp,0.1726,"main analysis, same subjects as the rerun: two-sided Wilcoxon p"
+xpe_diff_seeg_vs_scalp,0.027,without post-error trials: mean (seeg - scalp)
+xpe_higher_seeg_vs_scalp,9/14,without post-error trials: subjects where seeg > scalp
+xpe_wilcoxon_W_seeg_vs_scalp,31.5,without post-error trials: Wilcoxon statistic
+xpe_wilcoxon_p_seeg_vs_scalp,0.1873,without post-error trials: two-sided Wilcoxon p
+xpe_ref_diff_seeg_matched_vs_scalp,0.003,"main analysis, same subjects as the rerun: mean (seeg_matched - scalp)"
+xpe_ref_higher_seeg_matched_vs_scalp,7/14,"main analysis, same subjects as the rerun: subjects where seeg_matched > scalp"
+xpe_ref_wilcoxon_p_seeg_matched_vs_scalp,0.9032,"main analysis, same subjects as the rerun: two-sided Wilcoxon p"
+xpe_diff_seeg_matched_vs_scalp,0.007,without post-error trials: mean (seeg_matched - scalp)
+xpe_higher_seeg_matched_vs_scalp,8/14,without post-error trials: subjects where seeg_matched > scalp
+xpe_wilcoxon_W_seeg_matched_vs_scalp,49.0,without post-error trials: Wilcoxon statistic
+xpe_wilcoxon_p_seeg_matched_vs_scalp,0.8552,without post-error trials: two-sided Wilcoxon p
+xpe_ref_diff_combined_vs_scalp,0.038,"main analysis, same subjects as the rerun: mean (combined - scalp)"
+xpe_ref_higher_combined_vs_scalp,12/14,"main analysis, same subjects as the rerun: subjects where combined > scalp"
+xpe_ref_wilcoxon_p_combined_vs_scalp,0.0245,"main analysis, same subjects as the rerun: two-sided Wilcoxon p"
+xpe_diff_combined_vs_scalp,0.041,without post-error trials: mean (combined - scalp)
+xpe_higher_combined_vs_scalp,10/14,without post-error trials: subjects where combined > scalp
+xpe_wilcoxon_W_combined_vs_scalp,13.0,without post-error trials: Wilcoxon statistic
+xpe_wilcoxon_p_combined_vs_scalp,0.0107,without post-error trials: two-sided Wilcoxon p
+xpe_ref_diff_translated_vs_scalp,-0.033,"main analysis, same subjects as the rerun: mean (translated - scalp)"
+xpe_ref_higher_translated_vs_scalp,2/14,"main analysis, same subjects as the rerun: subjects where translated > scalp"
+xpe_ref_wilcoxon_p_translated_vs_scalp,0.0092,"main analysis, same subjects as the rerun: two-sided Wilcoxon p"
+xpe_diff_translated_vs_scalp,-0.034,without post-error trials: mean (translated - scalp)
+xpe_higher_translated_vs_scalp,2/14,without post-error trials: subjects where translated > scalp
+xpe_wilcoxon_W_translated_vs_scalp,14.0,without post-error trials: Wilcoxon statistic
+xpe_wilcoxon_p_translated_vs_scalp,0.0134,without post-error trials: two-sided Wilcoxon p
+xpe_red_flags_list,none,red flags in the rerun without post-error trials
+xpe_runtime_min,43.4,total runtime of the rerun
+leak_post_error_setsize4,282/301,paired trials after an incorrect trial that are SetSize 4
+leak_post_correct_setsize4,982/2967,paired trials after a correct trial that are SetSize 4
+red_flags_accuracy,0,number of [accuracy] red flags
+red_flags_null,0,number of [null] red flags
+red_flags_post-error,4,number of [post-error] red flags
+red_flags_runtime,1,number of [runtime] red flags

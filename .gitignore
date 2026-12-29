@@ -1,0 +1,13 @@
+# raw recordings: download from OpenNeuro (ds004752)
+*.edf
+*.mat
+/derivatives/
+
+# saved features: download cache.zip from this repo's releases
+/cache/
+/cache.zip
+
+# local files
+.DS_Store
+.venv/
+__pycache__/

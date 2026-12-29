@@ -1,0 +1,37 @@
+[16:36:33] root <dataset folder>; subjects ['01']; pilot=True
+[16:36:33] python 3.12.12, mne 1.13.2, scikit-learn 1.10.0, numpy 2.5.5, scipy 1.18.1, pandas 3.1.2, joblib 1.6.0, matplotlib 3.11.2
+[16:36:33] ===== sub-01 =====
+[16:36:33] Step 0/3: loading EDFs, cutting trials, preprocessing, caching
+[16:36:39]   sub-01 ses-01: 50 paired trials, scalp 17 ch @ 200 Hz, SEEG 48 contacts -> 42 bipolar @ 2000 Hz (ECoG excluded 0), 5.6 s
+[16:36:44]   sub-01 ses-02: 50 paired trials, scalp 17 ch @ 200 Hz, SEEG 48 contacts -> 42 bipolar @ 2000 Hz (ECoG excluded 0), 5.0 s
+[16:36:49]   sub-01 ses-03: 50 paired trials, scalp 17 ch @ 200 Hz, SEEG 48 contacts -> 42 bipolar @ 2000 Hz (ECoG excluded 0), 5.2 s
+[16:36:54]   sub-01 ses-04: 50 paired trials, scalp 17 ch @ 200 Hz, SEEG 48 contacts -> 42 bipolar @ 2000 Hz (ECoG excluded 0), 5.1 s
+[16:36:55]   scalp ref: ['linked ears (A1+A2)/2, A1/A2 dropped']; scalp channels 17: F3 F4 C3 C4 P3 P4 O1 O2 F7 F8 T3 T4 T5 T6 Fz Cz Pz
+[16:36:55]   SEEG: 48 SEEG contacts -> 42 bipolar; ECoG excluded [0]; unpaired contacts []; dropped by session intersection {'scalp': [], 'seeg': []}
+[16:36:55] Step 1: valid (all): 176 trials, class counts {4: 61, 6: 51, 8: 64}
+[16:36:55] Step 1: main (correct only): 163 trials, class counts {4: 61, 6: 47, 8: 55}
+[16:36:55]   drop log: {'all_paired': 200, 'artifact_flagged': 24, 'setsize0': 0, 'setsize0_also_artifact_flagged': 0, 'dropped_total': 24, 'valid': 176, 'dropped_incorrect_from_valid': 13, 'main_correct_only': 163}
+[16:36:56] Step 2: timing check verdict PASS: scalp {"encoding onset (1 s)": {"p": 0.000999000999000999, "peak_latency_s": 1.17, "peak_uV": -5.047356128692627}, "encoding offset (3 s)": {"p": 0.000999000999000999, "peak_latency_s": 3.31, "peak_uV": 3.271630048751831}, "probe onset (6 s)": {"p": 0.000999000999000999, "peak_latency_s": 6.165, "peak_uV": 4.56866979598999}}
+[16:36:56]         SEEG (22 ch): {"encoding onset (1 s)": {"p": 0.28771228771228774, "peak_latency_s": 1.12}, "encoding offset (3 s)": {"p": 0.2517482517482518, "peak_latency_s": 3.115}, "probe onset (6 s)": {"p": 0.5474525474525475, "peak_latency_s": 6.11}}
+[16:36:56] Step 4: CV LOSO; folds (train/test/overlap): [(121, 42, 0), (118, 45, 0), (126, 37, 0), (124, 39, 0)]
+[16:36:56]   scalp    : balanced acc 0.528 (85 features), C per fold [1.0, 0.01, 10.0, 0.01]
+[16:36:56]   seeg     : balanced acc 0.474 (210 features), C per fold [0.01, 0.1, 0.01, 1.0]
+[16:36:57]   combined : balanced acc 0.539 (295 features), C per fold [0.1, 0.1, 0.01, 0.01]
+[16:37:02]   seeg_matched (17 of 42 bipolar ch, 20 draws): mean 0.462 ± 0.030
+[16:37:03]   SEEG high-gamma 70-150 Hz only (secondary): 0.453
+[16:37:14]     permutation scalp: null mean 0.365 (SD 0.039), p = 0.0050  [11 s]
+[16:37:26]     permutation seeg: null mean 0.365 (SD 0.035), p = 0.0050  [12 s]
+[16:37:39]     permutation combined: null mean 0.361 (SD 0.035), p = 0.0050  [13 s]
+[16:37:40]   4_vs_8 (correct only): n=116 {4: 61, 8: 55} -> scalp 0.613, SEEG 0.649, combined 0.711
+[16:37:41]   all valid trials (incl. incorrect): n=176 {4: 61, 6: 51, 8: 64} -> scalp 0.548, SEEG 0.480, combined 0.546
+[16:37:42]   excluding post-error trials (correct only): n=155 {4: 53, 6: 47, 8: 55} -> scalp 0.496, SEEG 0.454, combined 0.494
+[16:37:42] Step 5: translator alpha per fold [100.0, 316.22776601683796, 316.22776601683796, 316.22776601683796]; median held-out r 210 targets: 0.211 (shuffled-pair baseline 0.126)
+[16:37:42]     delta    : median r 0.218 vs shuffled 0.180; frac targets above baseline 0.74
+[16:37:42]     theta    : median r 0.302 vs shuffled 0.182; frac targets above baseline 0.95
+[16:37:42]     alpha    : median r 0.275 vs shuffled 0.102; frac targets above baseline 0.95
+[16:37:42]     beta     : median r 0.214 vs shuffled 0.131; frac targets above baseline 0.79
+[16:37:42]     lowgamma : median r 0.122 vs shuffled 0.043; frac targets above baseline 0.74
+[16:37:42]   Eval B: classifier trained on real SEEG, tested on translated SEEG: balanced acc 0.395 (scalp 0.528, real SEEG 0.474)
+[16:37:42] Red flags: none
+[16:37:42] Timings (s): {"load+features": 21.8, "timing_check": 0.8, "model1_main": 6.9, "permutations": 36.2, "model1_secondary": 2.8, "model2": 0.4, "total": 68.8}
+[16:37:42] wrote <dataset folder>/results/PILOT.md
